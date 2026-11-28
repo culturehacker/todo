@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:49:15.391145+00:00",
+  "updatedAt": "2026-11-28T20:01:44.999478+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -29,46 +29,88 @@
   ],
   "items": [
     {
+      "sourceId": "verge",
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and H",
+      "published": "2026-11-28T14:15:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn",
+      "published": "2026-11-28T14:02:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui",
+      "published": "2026-11-28T13:54:58-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever c",
+      "published": "2026-11-28T13:15:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone tha",
+      "published": "2026-11-28T12:15:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Here’s what other Verge readers bought during Black Friday",
+      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more a",
+      "published": "2026-11-28T11:17:05-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, whic",
+      "published": "2026-11-28T11:04:47-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+      "summary": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, ",
+      "published": "2026-11-28T10:13:51-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "The Met’s Orientalism Exhibition Puts Edward Said on Display—and His Critique Aside",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/",
+      "summary": "Far from confronting the ideological premises of Orientalist representation, the exhibition seems to render them newly respectable.",
+      "published": "2026-11-28T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Here are the best Black Friday deals you can still grab for $30 or less",
+      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
+      "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo s",
+      "published": "2026-11-28T09:03:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
+      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
+      "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd ne",
+      "published": "2026-11-28T09:00:00-05:00"
+    },
+    {
       "sourceId": "artnews",
       "title": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
       "url": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139/",
       "summary": "The \"Atonement\" gown will be auctioned live at Christie's in London on December 9, where it is estimated to fetch between $130,940 an $157,125.",
       "published": "2026-11-27T23:42:27+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage startin",
-      "published": "2026-11-27T22:30:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The absolute best Black Friday deals you can still get",
-      "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and ",
-      "published": "2026-11-27T22:28:32-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "We found 60-odd Black Friday deals we love for $100 or less",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of ",
-      "published": "2026-11-27T20:30:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-      "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-      "summary": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced ",
-      "published": "2026-11-27T19:02:49-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-      "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-      "summary": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offse",
-      "published": "2026-11-27T18:53:19-05:00"
     },
     {
       "sourceId": "artnews",
@@ -85,46 +127,11 @@
       "published": "2026-11-27T18:35:57+00:00"
     },
     {
-      "sourceId": "verge",
-      "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-      "summary": "Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale",
-      "published": "2026-11-27T18:32:17-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-      "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-      "summary": "Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as ",
-      "published": "2026-11-27T18:32:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-      "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-      "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says",
-      "published": "2026-11-27T18:30:32-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Many of our favorite Blu-ray movies are over 50 percent off for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-      "summary": "No shade to those who love their subscription services, but viewing physical movies is a time-honored tradition that shouldn’t go away. Watching them doesn’t feel all that different, but deciding which movie to watch fee",
-      "published": "2026-11-27T18:30:00-05:00"
-    },
-    {
       "sourceId": "artnews",
       "title": "German Museum Transforms Permanent Collection Galleries into Gym to Attract Youth",
       "url": "https://www.artnews.com/art-news/news/german-museum-transforms-collection-galleries-into-gym-1234808112/",
       "summary": "\"Gym. Fit with Art\" unfolds in galleries at Düsseldorf's Kunstpalast museum displaying historic and contemporary art.",
       "published": "2026-11-27T18:23:54+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The new iPad Mini is getting its first major discount for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-      "summary": "We were big fans of Apple’s new iPad Mini when we reviewed it in early November, but its steep starting price of $699 was hard to swallow. Thankfully, the small tablet is already getting a sizable discount for Black Frid",
-      "published": "2026-11-27T17:30:00-05:00"
     },
     {
       "sourceId": "artnews",
@@ -160,13 +167,6 @@
       "url": "https://www.artnews.com/art-news/market/marie-antoinette-breast-bowl-hammers-past-estimate-rare-1234808074/",
       "summary": "The rare “nipple bowl” is one of four such bowls that was made for the French queen’s \"pleasure dairy\" near the Château de Versailles.",
       "published": "2026-11-26T18:28:25+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Lisa Marei Schmidt Appointed Director of Kunstmuseum Bern and Zentrum Paul Klee",
-      "url": "https://www.artnews.com/art-news/news/lisa-schmidt-director-kunstmuseum-bern-zentrum-paul-klee-1234808049/",
-      "summary": "She will start at her new post on August 1, 2027.",
-      "published": "2026-11-26T15:46:45+00:00"
     },
     {
       "sourceId": "filmmaker",
