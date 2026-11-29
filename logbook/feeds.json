@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:01:44.999478+00:00",
+  "updatedAt": "2026-11-29T07:27:22.295592+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -29,18 +29,46 @@
   ],
   "items": [
     {
+      "sourceId": "artnews",
+      "title": "Jeff Koons’ ‘Rabbit’ Returns to the Macy’s Thanksgiving Day Parade",
+      "url": "https://www.artnews.com/art-news/news/jeff-koons-rabbit-returns-macys-thanksgiving-day-parade-1234808153/",
+      "summary": "A 53.5-foot-tall inflatable version of Jeff Koons’s Rabbit (1986) made its return to the Macy’s Thanksgiving Day Parade, which was pushed back two days after a storm brought heavy rain and high winds to New York.",
+      "published": "2026-11-28T20:21:14+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Almost every great Black Friday deal is still available",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn",
+      "published": "2026-11-28T19:29:18-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you ne",
+      "published": "2026-11-28T16:15:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in b",
+      "published": "2026-11-28T15:15:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "People are pissed about Shrek 5’s new look",
+      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dr",
+      "published": "2026-11-28T15:04:57-05:00"
+    },
+    {
       "sourceId": "verge",
       "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
       "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
       "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and H",
       "published": "2026-11-28T14:15:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn",
-      "published": "2026-11-28T14:02:00-05:00"
     },
     {
       "sourceId": "verge",
@@ -78,32 +106,11 @@
       "published": "2026-11-28T11:04:47-05:00"
     },
     {
-      "sourceId": "verge",
-      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
-      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "summary": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, ",
-      "published": "2026-11-28T10:13:51-05:00"
-    },
-    {
       "sourceId": "artnews",
       "title": "The Met’s Orientalism Exhibition Puts Edward Said on Display—and His Critique Aside",
       "url": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/",
       "summary": "Far from confronting the ideological premises of Orientalist representation, the exhibition seems to render them newly respectable.",
       "published": "2026-11-28T10:00:00+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Here are the best Black Friday deals you can still grab for $30 or less",
-      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-      "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo s",
-      "published": "2026-11-28T09:03:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd ne",
-      "published": "2026-11-28T09:00:00-05:00"
     },
     {
       "sourceId": "artnews",
@@ -160,13 +167,6 @@
       "url": "https://www.artnews.com/art-news/artists/batima-zaurbekova-retrospective-almaty-kazakhstan-1234807853/",
       "summary": "The 80-year-old artist is the subject of a major retrospective at the Abylkhan Kasteyev National Museum of Arts.",
       "published": "2026-11-27T10:00:00+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Rare Marie Antoinette ‘Breast Bowl’ Hammers for $2.47 M. in Paris, Surpassing Top Estimate",
-      "url": "https://www.artnews.com/art-news/market/marie-antoinette-breast-bowl-hammers-past-estimate-rare-1234808074/",
-      "summary": "The rare “nipple bowl” is one of four such bowls that was made for the French queen’s \"pleasure dairy\" near the Château de Versailles.",
-      "published": "2026-11-26T18:28:25+00:00"
     },
     {
       "sourceId": "filmmaker",
