@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:31:22.815011+00:00",
+  "updatedAt": "2026-11-30T08:22:41.937762+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -30,9 +30,30 @@
   "items": [
     {
       "sourceId": "verge",
+      "title": "The best Cyber Monday deals you can already shop",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and th",
+      "published": "2026-11-29T17:21:43-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door sess",
+      "published": "2026-11-29T16:43:48-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, ",
+      "published": "2026-11-29T16:01:01-05:00"
+    },
+    {
+      "sourceId": "verge",
       "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
       "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving Day leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the ",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the star",
       "published": "2026-11-29T15:30:00-05:00"
     },
     {
@@ -44,9 +65,9 @@
     },
     {
       "sourceId": "verge",
-      "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
       "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads. As always, you can also try out the strea",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try",
       "published": "2026-11-29T15:00:00-05:00"
     },
     {
@@ -55,13 +76,6 @@
       "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
       "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of ",
       "published": "2026-11-29T14:48:46-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we",
-      "published": "2026-11-29T13:33:42-05:00"
     },
     {
       "sourceId": "verge",
@@ -79,24 +93,10 @@
     },
     {
       "sourceId": "verge",
-      "title": "How GoPro built a better action camera at the exact right time",
-      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. G",
-      "published": "2026-11-29T12:14:57-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "summary": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this ",
-      "published": "2026-11-29T12:12:12-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "summary": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber M",
-      "published": "2026-11-29T11:30:00-05:00"
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we",
+      "published": "2026-11-29T12:17:00-05:00"
     },
     {
       "sourceId": "artnews",
