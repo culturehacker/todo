@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:20:23.357907+00:00",
+  "updatedAt": "2026-12-04T07:56:21.780480+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -30,227 +30,248 @@
   "items": [
     {
       "sourceId": "artnews",
-      "title": "Art Basel Miami Beach Opens With Familiar Art, a Slow Pace, and a Different Kind of Buyer",
-      "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/",
-      "summary": "The vibe on the floor at Art Basel felt most akin to a clearing of a given gallery’s inventory in order to make sure the balance sheets break even.",
-      "published": "2026-12-03T01:34:35+00:00"
+      "title": "Settling One Vacancy, Smithsonian Taps Insider to Lead African American History Museum",
+      "url": "https://www.artnews.com/art-news/news/smithsonian-african-american-history-museum-director-shanita-brackett-1234809003/",
+      "summary": "Shanita Brackett takes the helm as Secretary Lonnie Bunch, the museum's founding director, prepares to depart the Smithsonian.",
+      "published": "2026-12-03T21:03:17+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Notre-Dame de Paris to Unveil New, Controversial Stained-Glass Windows by Claire Tabouret",
-      "url": "https://www.artnews.com/art-news/news/notre-dame-de-paris-unveil-stained-glass-windows-claire-tabouret-1234808830/",
-      "summary": "Installing the contemporary windows have \"in no way weakened\" the Venice Charter, despite their replacement of 19th-century originals by Viollet-le-Duc, said an official spokesperson.",
-      "published": "2026-12-02T22:55:03+00:00"
+      "title": "Zero 10: Somewhere Between the Matrix and Disneyland at Art Basel Miami Beach",
+      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-zero-10-digital-ai-art-1234809019/",
+      "summary": "Somewhere between a technology showcase and an amusement park, Zero 10 offers plenty of novelty, a few questionable screensavers, and some genuinely compelling art.",
+      "published": "2026-12-03T20:38:42+00:00"
     },
     {
-      "sourceId": "verge",
-      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more ",
-      "published": "2026-12-02T21:27:25-05:00"
+      "sourceId": "nieman",
+      "title": "Amid the AI slop, newsrooms will embrace the weird and authentically local",
+      "url": "https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/",
+      "summary": "I predict that, in 2027, we’ll all be pahking ah cahs in Hahvid Yahd. Of course, I’m just kidding. (Everyone at Nieman Lab knows you don’t park there — unless you’re on a mission to get your car towed.) I throw that clic",
+      "published": "2026-12-03T20:22:47+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Journalism escapes the AI subsidy trap",
+      "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+      "summary": "Running open models on hardware inside the newsroom is key to journalistic independence. 2027 is the year newsrooms will realize they need a credible plan to come off AI’s current teaser rates and terms, and build safe a",
+      "published": "2026-12-03T20:22:43+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Journalism will rebuild the apprenticeship ladder",
+      "url": "https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/",
+      "summary": "For decades, journalists learned the craft by doing it. They researched and reported. Tracked down sources. Sat through public meetings. Conducted interviews and transcribed notes. Checked facts and confirmed quotes. Wro",
+      "published": "2026-12-03T20:22:38+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Own the immaculate bit",
+      "url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+      "summary": "The first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy. News organizations produce these every day, yet we’ve only ever sold articles made from them. The publishers wh",
+      "published": "2026-12-03T20:22:34+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Corruption reporting roars back into style",
+      "url": "https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/",
+      "summary": "When David Simon, creator of “The Wire” and former reporter, testified before Congress about the decline of local newspapers in 2009, he proclaimed that the next 10 to 15 years would be a golden era for graft in America.",
+      "published": "2026-12-03T20:22:29+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Journalists will have to prove they’re human",
+      "url": "https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/",
+      "summary": "I was scrolling through Reddit when I started to notice a trend I hadn’t seen before: Redditors were accusing each other of being bots or of using AI to write their posts. Reddit has recently become my social platform of",
+      "published": "2026-12-03T20:22:25+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Journalism and mass communication degrees morph into content creation and product management programs",
+      "url": "https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/",
+      "summary": "Over the next year, journalism and mass communication degrees will morph into content creation and product management programs. I refer to all media-related degrees: journalism, advertising, public relations, digital med",
+      "published": "2026-12-03T20:22:20+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Creator journalism will become just journalism",
+      "url": "https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/",
+      "summary": "I’ve been having a lot of flashbacks to the late 2000s, when I started teaching a class that focused on citizen journalism, blogging, and social media. One of my assigned readings as the class evolved became a piece publ",
+      "published": "2026-12-03T20:22:14+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Local news funding builds learning in",
+      "url": "https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/",
+      "summary": "Local news has wide-ranging, positive effects on the communities it serves that are broader than any one newsroom can measure. In 2027, we will start to figure out how to measure local news’ impact without burdening indi",
+      "published": "2026-12-03T20:22:11+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Journalists team up with responsible AI talent to co-author AI’s next chapter",
+      "url": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
+      "summary": "It was 2013 at The Washington Post, and while everyone was making their way to the basement for a big announcement, I was on the phone finalizing plans to spend the next year at the Stanford d.school. One year later, the",
+      "published": "2026-12-03T20:22:07+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Validation culture gets worse",
+      "url": "https://www.niemanlab.org/2026/12/validation-culture-gets-worse/",
+      "summary": "I am not sanguine about the future of news and journalism in 2027. Trends that began a while ago are going to continue that are inimical to what journalism is all about — or should be all about. These run the gamut from ",
+      "published": "2026-12-03T20:22:04+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "The next j-school class already has millions of followers",
+      "url": "https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/",
+      "summary": "On the first day of journalism school this autumn, a student asked me for advice about their content strategy. They already had a substantial following. A few weeks later, another asked me where the line between content ",
+      "published": "2026-12-03T20:22:02+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Warren Buffet Has Died at 96—He Famously Said Art Is a Terrible Investment",
-      "url": "https://www.artnews.com/art-news/market/warren-buffet-death-art-bad-investment-mona-lisa-1234808607/",
-      "summary": "The legendary billionaire investor used the Mona Lisa to explain why art is a bad investment.",
-      "published": "2026-12-02T21:14:50+00:00"
+      "title": "British Family Returns 2,350-Year-Old Sarcophagus Lid to Egypt",
+      "url": "https://www.artnews.com/art-news/news/uk-family-returns-sarcophagus-lid-egypt-1234809022/",
+      "summary": "The artifact was officially handed over to Egypt’s Ministry of Tourism and Antiquities during a ceremony on December 1.",
+      "published": "2026-12-03T20:01:43+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "After a Decade-Long Fight, Barcelona’s MNAC Finally Gives Up Sijena Murals",
-      "url": "https://www.artnews.com/art-news/news/sijena-murals-returned-mnac-1234808742/",
-      "summary": "The restitution follows a court order issued in 2025.",
-      "published": "2026-12-02T21:06:59+00:00"
+      "title": "Why Do Dealers Rank So Low on ArtReview’s ‘Power 100’ List?",
+      "url": "https://www.artnews.com/art-news/news/artreview-power-100-list-dealers-rank-low-1234809014/",
+      "summary": "Not a single dealer appears in the top 50 on this year's edition.",
+      "published": "2026-12-03T19:58:43+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion e",
+      "published": "2026-12-03T19:06:25-05:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Artist and Filmmaker Clément Cogitore to Represent France at the 2028 Venice Biennale",
-      "url": "https://www.artnews.com/art-news/news/artist-and-filmmaker-clement-cogitore-to-represent-france-at-the-2028-venice-biennale-1234808618/",
-      "summary": "Cogitore will also have a large solo show of his artworks at the Jeu de Paume in Paris from January to May, 2028, which he is curating alongside pieces from the Centre Pompidou.",
-      "published": "2026-12-02T20:21:08+00:00"
+      "title": "880-Pound Bronze Statue of Orpheus Stolen From Public Park in France",
+      "url": "https://www.artnews.com/art-news/news/bronze-statue-orpheus-stolen-park-grenoble-france-1234809007/",
+      "summary": "The statue is worth $432,500, according to French police.",
+      "published": "2026-12-03T18:16:16+00:00"
     },
     {
-      "sourceId": "nieman",
-      "title": "The year AI upends the natural order",
-      "url": "https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/",
-      "summary": "2027 will be the year when the rules change. Or more precisely, the year we see the rules change; they’ve already changed. While we’ve been focused on the every-two-week cycle of new! and better! and astonishing! capabil",
-      "published": "2026-12-02T20:17:30+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Newsroom AI agents should help people talk about the news",
-      "url": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
-      "summary": "In 2027 newsrooms will start deploying AI agents into their own community channels and discussion forums. These agents might offer alternative perspectives, draw links to related coverage, and provide additional context ",
-      "published": "2026-12-02T20:17:29+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Everyone will try to credential news creators in 2027. Nobody should.",
-      "url": "https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/",
-      "summary": "In 2027, several competing entities will claim the ability to define or credential people who share or produce news in the creator ecosystem. It’s a conversation happening across the journalism industry, in creator netwo",
-      "published": "2026-12-02T20:17:25+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "A critical year for keeping the opposition honest",
-      "url": "https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/",
-      "summary": "For almost nine of the last 12 years, Donald Trump has been the dominant figure in American politics. That era seems now to be beginning to draw to a close. To be sure, there will be more damage, perhaps even greater cha",
-      "published": "2026-12-02T20:17:23+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Local news learns to finish the job",
-      "url": "https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/",
-      "summary": "Before I started Planet Detroit, I spent 15 years as a community planner in county government in Metro Detroit. I worked mostly on local environmental issues like wetlands and watershed management, trails and recreation,",
-      "published": "2026-12-02T20:17:20+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Mistrust of national outlets will grow",
-      "url": "https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/",
-      "summary": "During the evening of November 13th, a systems outage led the FAA to ground all flights nationwide, affecting thousands of travelers and causing chaos at airports all around the nation for hours. The next morning, I was ",
-      "published": "2026-12-02T20:17:19+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Creator collaborations will price out most of news media",
-      "url": "https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/",
-      "summary": "Newsrooms that didn’t collaborate with creators last year, or the year before, now have a bit of a pickle on their hands. Why? Because they missed the moment when a lot of this audience-grabbing talent was actually affor",
-      "published": "2026-12-02T20:17:17+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "A California policy byproduct toughens up independent publishers",
-      "url": "https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/",
-      "summary": "One of my long-running pieces of advice for LION members and those we help with our Audits program has been a boring piece of business blocking and tackling: Carry media liability insurance. Our data shows that about 40 ",
-      "published": "2026-12-02T20:17:16+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Artisanal, organic, all-natural news",
-      "url": "https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/",
-      "summary": "In 2027, the digital spaces we inhabit will continue their descent into slop-filled madness. Social feeds that once promised to provide genuine connection with loved ones or civil dialogue across communities (however rar",
-      "published": "2026-12-02T20:17:14+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "AI detectors become must-have software for anyone working in journalism",
-      "url": "https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/",
-      "summary": "In my job as the editor of a small nonprofit news outlet, I’m using a growing suite of AI tools on a regular basis, for things like research, data analysis, audio transcription and video editing. But there’s one new piec",
-      "published": "2026-12-02T20:17:13+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Publishers unbundle their newsletters",
-      "url": "https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/",
-      "summary": "Savoy Hotel, London, 1995. Jim Barksdale, the CEO of Netscape, meets with investment bankers as part of an IPO roadshow. “Gentlemen”, he says, “there are only two ways I know of to make money: bundling and unbundling.” T",
-      "published": "2026-12-02T20:17:11+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "No more “-gates”",
-      "url": "https://www.niemanlab.org/2026/12/no-more-gates/",
-      "summary": "Reporters and editors are humble people who often stew about their work and acknowledge their mistakes. They are always willing to question their actions and seek ways to improve. In the coming year, they will take part ",
-      "published": "2026-12-02T20:17:09+00:00"
+      "sourceId": "verge",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiate",
+      "published": "2026-12-03T18:15:00-05:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Why Did This Louis XV Soup Tureen Just Sell for $15.8 M.?",
-      "url": "https://www.artnews.com/art-news/market/why-did-this-louis-xv-soup-tureen-just-sell-for-12-million-1234808621/",
-      "summary": "It's not just any tureen.",
-      "published": "2026-12-02T19:09:40+00:00"
+      "title": "Trump’s Library Foundation Eyes Buying Historic Red Cross Building That Would Give It a Full City Block",
+      "url": "https://www.artnews.com/art-news/news/trump-library-foundation-red-cross-building-1234808996/",
+      "summary": "The building in Washington, D.C., was granted by Congress in 1913.",
+      "published": "2026-12-03T18:03:41+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa",
+      "published": "2026-12-03T17:59:14-05:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Michael Caine, Actor and Art Collector, Has Died at 93",
-      "url": "https://www.artnews.com/art-news/news/michael-caine-actor-art-collector-died-93-1234808608/",
-      "summary": "Caine collected a wide range of art, including pieces by British painters, Impressionist works, contemporary paintings, and historic prints.",
-      "published": "2026-12-02T18:38:09+00:00"
+      "title": "Rodin ‘Thinker’ Discovered in Swiss Apartment Heads to Auction with $8 M. Estimate",
+      "url": "https://www.artnews.com/art-news/news/rodins-the-thinker-hits-auction-for-8-million-1234808983/",
+      "summary": "The Piguet cast was made in 1919, two years after Rodin's death.",
+      "published": "2026-12-03T17:51:27+00:00"
+    },
+    {
+      "sourceId": "filmmaker",
+      "title": "A Story of This Place: Hawaiʻi International Film Festival 2026",
+      "url": "https://filmmakermagazine.com/134887-a-story-of-this-place-hawaii-international-film-festival-2026/",
+      "summary": "Though “Voyagers and Visionaries” was the theme of this year’s Hawaiʻi International Film Festival, its most striking works were more about honoring a connection to homeland. Attending HIFF means witnessing Hawaiʻi on it",
+      "published": "2026-12-03T17:51:08+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Andy Warhol Foundation Awards Over $1 M. in Grants to 31 Arts Writers",
-      "url": "https://www.artnews.com/art-news/news/andy-warhol-foundation-arts-writer-grants-2026-1234808610/",
-      "summary": "Several—Re’al Christian, Eana Kim, Beatrice Loayza, and Steven Vargas—have contributed to Art in America or ARTnews.",
-      "published": "2026-12-02T18:34:09+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says include",
-      "published": "2026-12-02T18:27:44-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The iPhone Duo might have more hinge issues",
-      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact App",
-      "published": "2026-12-02T18:04:30-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-      "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Mee",
-      "published": "2026-12-02T17:02:39-05:00"
+      "title": "MoMA’s Sarah Suzuki, Who Led a Celebrated Rehang, Picked to Direct MCA Chicago",
+      "url": "https://www.artnews.com/art-news/news/sarah-suzuki-mca-chicago-director-1234808564/",
+      "summary": "She takes the reins from longtime leader Madeleine Grynsztejn.",
+      "published": "2026-12-03T17:30:00+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Federal Commission to Urge Creation of Smithsonian Asian Pacific American Museum, Actor and Art Collector Michael Caine Has Died, $15.8 M. Soup Bowl Breaks Auction Record, and More",
-      "url": "https://www.artnews.com/art-news/news/actor-art-collector-michael-caine-has-died-morning-links-1234808563/",
-      "summary": "Here's what we're reading this morning.",
-      "published": "2026-12-02T16:21:46+00:00"
+      "title": "Ron Nagle, Artist Whose Unclassifiable Ceramics Charmed and Unsettled, Dies at 87",
+      "url": "https://www.artnews.com/art-news/news/ron-nagle-artist-dead-1234808908/",
+      "summary": "Nagle wrote songs recorded by Barbra Streisand and did sound effect for The Exorcist, but his real legacy is a body of small sculptures, at once sensual and grotesque, that confounded critics.",
+      "published": "2026-12-03T17:14:58+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "NADA and Untitled Open in Miami With a Bejeweled Carousel, Rum Shots, and Early Sales",
-      "url": "https://www.artnews.com/art-news/market/nada-untitled-miami-art-fairs-report-1234808567/",
-      "summary": "The relentless art fair calendar can often feel like a carousel, especially during Miami Art Week. It was a welcome surprise, then, to see that metaphor translated into a fantastic rhinestone-encrusted artwork at NADA Mi",
-      "published": "2026-12-02T16:00:22+00:00"
+      "title": "The Best New York Art Exhibitions of 2026",
+      "url": "https://www.artnews.com/list/art-news/news/best-art-exhibitions-2026-new-york-1234808718/",
+      "summary": "Many of the best shows appeared at alternative spaces or in small and midsize galleries.",
+      "published": "2026-12-03T16:53:15+00:00"
     },
     {
       "sourceId": "verge",
-      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-      "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
-      "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks",
-      "published": "2026-12-02T16:00:00-05:00"
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affa",
+      "published": "2026-12-03T16:47:18-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive vi",
-      "published": "2026-12-02T14:01:43-05:00"
+      "title": "Congress to Jensen: Seriously?",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable compani",
+      "published": "2026-12-03T16:36:56-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "Xbox is cracking down on achievement stacking",
-      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"A",
-      "published": "2026-12-02T14:00:00-05:00"
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. ",
+      "published": "2026-12-03T16:33:10-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-      "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, ",
-      "published": "2026-12-02T13:52:33-05:00"
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down fro",
+      "published": "2026-12-03T16:28:07-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
-      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics inv",
-      "published": "2026-12-02T13:23:07-05:00"
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint ma",
+      "published": "2026-12-03T15:22:46-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "Want to do your own peptide research? There’s a data problem",
-      "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show",
-      "published": "2026-12-02T13:00:00-05:00"
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the pr",
+      "published": "2026-12-03T15:13:23-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and",
+      "published": "2026-12-03T13:42:42-05:00"
+    },
+    {
+      "sourceId": "filmmaker",
+      "title": "Eleanor Coppola Finally Gets Her Say",
+      "url": "https://filmmakermagazine.com/134880-eleanor-coppola-finally-gets-her-say/",
+      "summary": "Of all the Coppolas, Eleanor—wife of Francis, mother of Sofia—has tended to fly under the radar. She was a writer, a designer, a filmmaker, and an installation artist, yet she remains best known for the documentary foota",
+      "published": "2026-12-02T20:00:29+00:00"
+    },
+    {
+      "sourceId": "filmmaker",
+      "title": "Awards Season Is On",
+      "url": "https://filmmakermagazine.com/134867-considerations-awards-season-is-on/",
+      "summary": "There’s no true consensus on when “awards season” actually begins. The work of tracking awards hopefuls often begins in the summer, when the major players—the directors, actors, producers, and below-the-line contenders—a",
+      "published": "2026-12-01T20:00:22+00:00"
     },
     {
       "sourceId": "filmmaker",
@@ -398,27 +419,6 @@
       "url": "https://filmmakermagazine.com/134785-letterboxd-for-sale/",
       "summary": "Depending on one’s level of engagement, Letterboxd—the wildly popular film-logging and review platform, with a user base that recently topped 30 million—has two very different sides. My years of firsthand reconnaissance ",
       "published": "2026-11-11T15:26:41+00:00"
-    },
-    {
-      "sourceId": "filmmaker",
-      "title": "Into the Woods",
-      "url": "https://filmmakermagazine.com/134778-considerations-into-the-woods/",
-      "summary": "Cinematographer Caleb Deschanel is a six-time Oscar nominee, having earned nods for The Right Stuff (1983), The Natural (1984), Fly Away Home (1996), The Patriot (2000), The Passion of the Christ (2003), and Never Look A",
-      "published": "2026-11-10T15:16:18+00:00"
-    },
-    {
-      "sourceId": "filmmaker",
-      "title": "Albert Serra Dares to Look",
-      "url": "https://filmmakermagazine.com/134766-albert-serra-dares-to-look/",
-      "summary": "“I will not shoot a film about a concert. I don’t give a shit about a concert.” So was Sixteen Moments of My Life (2026), a film about a concert, introduced by its director, Albert Serra, ahead of its world premiere at L",
-      "published": "2026-11-09T15:40:02+00:00"
-    },
-    {
-      "sourceId": "filmmaker",
-      "title": "Designing Godzilla with Takashi Yamazaki",
-      "url": "https://filmmakermagazine.com/134728-designing-godzilla-takashi-yamazaki/",
-      "summary": "The most striking aspect of Godzilla Minus One’s (2023) back-to-basics approach to the classic kaiju is the quality of its VFX work. The famous atomic lizard has seen a resurgence since the American Godzilla reboot, dire",
-      "published": "2026-11-05T18:04:17+00:00"
     }
   ]
 }
