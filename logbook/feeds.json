@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:56:21.780480+00:00",
+  "updatedAt": "2026-12-04T20:51:05.036902+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -30,17 +30,143 @@
   "items": [
     {
       "sourceId": "artnews",
-      "title": "Settling One Vacancy, Smithsonian Taps Insider to Lead African American History Museum",
-      "url": "https://www.artnews.com/art-news/news/smithsonian-african-american-history-museum-director-shanita-brackett-1234809003/",
-      "summary": "Shanita Brackett takes the helm as Secretary Lonnie Bunch, the museum's founding director, prepares to depart the Smithsonian.",
-      "published": "2026-12-03T21:03:17+00:00"
+      "title": "Pioneer Works Faces Backlash After Hosting Palantir Holiday Party",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-holiday-party-controversy-1234809225/",
+      "summary": "A part-time worker has reportedly resigned in protest, and some writers and high-profile cultural workers are criticizing the rental.",
+      "published": "2026-12-04T19:44:34+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Zero 10: Somewhere Between the Matrix and Disneyland at Art Basel Miami Beach",
-      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-zero-10-digital-ai-art-1234809019/",
-      "summary": "Somewhere between a technology showcase and an amusement park, Zero 10 offers plenty of novelty, a few questionable screensavers, and some genuinely compelling art.",
-      "published": "2026-12-03T20:38:42+00:00"
+      "title": "Frédéric Rouzaud of Champagne House Maison Louis Roederer on Helping Emerging Artists Find Lasting Audiences",
+      "url": "https://www.artnews.com/art-news/news/art-week-nyc-maison-louis-roederer-champagne-frederic-rouzaud-patronage-1234809069/",
+      "summary": "Rouzard, the seventh generation of his family to lead the Roederer Champagne house, started the foundation in 2011.",
+      "published": "2026-12-04T19:43:01+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
+      "url": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/",
+      "summary": "Rally, one of the first fractional investing platforms, had planned to convert to a publicly traded fund.",
+      "published": "2026-12-04T19:41:55+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Judge Rules That Kennedy Center Can Close for Two Years for Renovations, a ‘Win’ for Trump",
+      "url": "https://www.artnews.com/art-news/news/kennedy-center-judge-rules-closure-two-years-trump-1234809229/",
+      "summary": "Donald Trump treated the closure as a \"BIG WIN.\"",
+      "published": "2026-12-04T19:40:07+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Art Scammer Turned FBI Informant Tried—Unsuccessfully—to Avoid His Own Sentencing Hearing",
+      "url": "https://www.artnews.com/art-news/news/leslie-roberts-warhol-art-crime-miami-skipped-sentencing-1234809216/",
+      "summary": "Leslie Roberts was sentenced to nearly four years in prison for selling more than $6 million in fake Warhols from his Miami gallery.",
+      "published": "2026-12-04T18:52:52+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Every National Pavilion at the 2028 Venice Biennale Announced So Far",
+      "url": "https://www.artnews.com/list/art-news/news/2028-venice-biennale-national-pavilions-1234808900/",
+      "summary": "Whether these presentation will continue the 2026 edition’s controversies remains an open question.",
+      "published": "2026-12-04T17:41:50+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Immersive Spatialized-Sound Festival Comes to Brooklyn’s Powerhouse Arts",
+      "url": "https://www.artnews.com/art-news/news/maximum-sound-powerhouse-arts-1234809168/",
+      "summary": "The lineup includes Stephen O'Malley, Merzbow, Raven Chacon, and Godspeed You! Black Emperor.",
+      "published": "2026-12-04T17:32:56+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Firelei Báez to Create Next Chanel Commission at Berlin’s Hamburger Bahnhof",
+      "url": "https://www.artnews.com/art-news/news/firelei-baez-next-chanel-commission-hamburger-bahnhof-1234809124/",
+      "summary": "April 30, 2027 to January 9, 2028, the New York-based artist will display a site-specific large-scale installation in the museum’s Historische Halle.",
+      "published": "2026-12-04T17:16:27+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "In Miami Beach, Marcel Dzama Asks, ‘Who Loves the Moon?’",
+      "url": "https://www.artnews.com/art-news/artists/marcel-dzama-capital-one-cultivist-miami-commission-1234809103/",
+      "summary": "The New York–based artist presents an immersive journey to the moon as part of a commission by Capital One and The Cultivist.",
+      "published": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Art Basel Miami Beach May Have Dropped Meridians, But Thankfully Not Monumental Art",
+      "url": "https://www.artnews.com/list/art-news/market/art-basel-miami-beach-2026-monumental-sculpture-meridians-1234809108/",
+      "summary": "With Meridians gone and gallery booths getting bigger, monumental sculptures are scattered throughout the fair. It's a welcome change.",
+      "published": "2026-12-04T16:34:31+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your ow",
+      "published": "2026-12-04T14:27:07-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the heari",
+      "published": "2026-12-04T13:45:03-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPo",
+      "published": "2026-12-04T12:53:03-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having t",
+      "published": "2026-12-04T11:00:12-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level o",
+      "published": "2026-12-04T11:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Jensen Huang’s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a p",
+      "published": "2026-12-04T10:03:43-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is",
+      "published": "2026-12-04T10:01:58-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Kindle is finally a great gadget",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly succes",
+      "published": "2026-12-04T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u",
+      "published": "2026-12-04T08:57:34-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Valve’s canceled indie showcase has left some developers scrambling",
+      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, ",
+      "published": "2026-12-04T08:00:00-05:00"
     },
     {
       "sourceId": "nieman",
@@ -127,137 +253,11 @@
       "published": "2026-12-03T20:22:02+00:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "British Family Returns 2,350-Year-Old Sarcophagus Lid to Egypt",
-      "url": "https://www.artnews.com/art-news/news/uk-family-returns-sarcophagus-lid-egypt-1234809022/",
-      "summary": "The artifact was officially handed over to Egypt’s Ministry of Tourism and Antiquities during a ceremony on December 1.",
-      "published": "2026-12-03T20:01:43+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Why Do Dealers Rank So Low on ArtReview’s ‘Power 100’ List?",
-      "url": "https://www.artnews.com/art-news/news/artreview-power-100-list-dealers-rank-low-1234809014/",
-      "summary": "Not a single dealer appears in the top 50 on this year's edition.",
-      "published": "2026-12-03T19:58:43+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion e",
-      "published": "2026-12-03T19:06:25-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "880-Pound Bronze Statue of Orpheus Stolen From Public Park in France",
-      "url": "https://www.artnews.com/art-news/news/bronze-statue-orpheus-stolen-park-grenoble-france-1234809007/",
-      "summary": "The statue is worth $432,500, according to French police.",
-      "published": "2026-12-03T18:16:16+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiate",
-      "published": "2026-12-03T18:15:00-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Trump’s Library Foundation Eyes Buying Historic Red Cross Building That Would Give It a Full City Block",
-      "url": "https://www.artnews.com/art-news/news/trump-library-foundation-red-cross-building-1234808996/",
-      "summary": "The building in Washington, D.C., was granted by Congress in 1913.",
-      "published": "2026-12-03T18:03:41+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa",
-      "published": "2026-12-03T17:59:14-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Rodin ‘Thinker’ Discovered in Swiss Apartment Heads to Auction with $8 M. Estimate",
-      "url": "https://www.artnews.com/art-news/news/rodins-the-thinker-hits-auction-for-8-million-1234808983/",
-      "summary": "The Piguet cast was made in 1919, two years after Rodin's death.",
-      "published": "2026-12-03T17:51:27+00:00"
-    },
-    {
       "sourceId": "filmmaker",
       "title": "A Story of This Place: Hawaiʻi International Film Festival 2026",
       "url": "https://filmmakermagazine.com/134887-a-story-of-this-place-hawaii-international-film-festival-2026/",
       "summary": "Though “Voyagers and Visionaries” was the theme of this year’s Hawaiʻi International Film Festival, its most striking works were more about honoring a connection to homeland. Attending HIFF means witnessing Hawaiʻi on it",
       "published": "2026-12-03T17:51:08+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "MoMA’s Sarah Suzuki, Who Led a Celebrated Rehang, Picked to Direct MCA Chicago",
-      "url": "https://www.artnews.com/art-news/news/sarah-suzuki-mca-chicago-director-1234808564/",
-      "summary": "She takes the reins from longtime leader Madeleine Grynsztejn.",
-      "published": "2026-12-03T17:30:00+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Ron Nagle, Artist Whose Unclassifiable Ceramics Charmed and Unsettled, Dies at 87",
-      "url": "https://www.artnews.com/art-news/news/ron-nagle-artist-dead-1234808908/",
-      "summary": "Nagle wrote songs recorded by Barbra Streisand and did sound effect for The Exorcist, but his real legacy is a body of small sculptures, at once sensual and grotesque, that confounded critics.",
-      "published": "2026-12-03T17:14:58+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "The Best New York Art Exhibitions of 2026",
-      "url": "https://www.artnews.com/list/art-news/news/best-art-exhibitions-2026-new-york-1234808718/",
-      "summary": "Many of the best shows appeared at alternative spaces or in small and midsize galleries.",
-      "published": "2026-12-03T16:53:15+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affa",
-      "published": "2026-12-03T16:47:18-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Congress to Jensen: Seriously?",
-      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable compani",
-      "published": "2026-12-03T16:36:56-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
-      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. ",
-      "published": "2026-12-03T16:33:10-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
-      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
-      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down fro",
-      "published": "2026-12-03T16:28:07-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint ma",
-      "published": "2026-12-03T15:22:46-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
-      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
-      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the pr",
-      "published": "2026-12-03T15:13:23-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and",
-      "published": "2026-12-03T13:42:42-05:00"
     },
     {
       "sourceId": "filmmaker",
