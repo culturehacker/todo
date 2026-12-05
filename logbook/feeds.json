@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:46:12.596343+00:00",
+  "updatedAt": "2026-12-05T20:29:56.812344+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,62 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "verge",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph",
+      "published": "2026-12-05T14:49:32-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
+      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
+      "summary": "From champagne receptions and exclusive dinners to stand-up comedy and a humiliating chess defeat, three nights on the art world's most exhausting social circuit.",
+      "published": "2026-12-05T14:12:09+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love a",
+      "published": "2026-12-05T11:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard ",
+      "published": "2026-12-05T10:58:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an",
+      "published": "2026-12-05T10:00:00-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Two Surrealist Book Shows Set the Pleasure of Print Against Our Digital Doldrums",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/surrealist-book-moma-mfa-boston-man-ray-1234809077/",
+      "summary": "Books formed one of the foremost vehicles of Surrealist collaboration.",
+      "published": "2026-12-05T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it",
+      "published": "2026-12-05T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.",
+      "published": "2026-12-05T08:00:00-05:00"
+    },
     {
       "sourceId": "artnews",
       "title": "Pioneer Works Faces Backlash After Hosting Palantir Holiday Party",
@@ -106,67 +162,11 @@
       "published": "2026-12-04T17:16:27+00:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "In Miami Beach, Marcel Dzama Asks, ‘Who Loves the Moon?’",
-      "url": "https://www.artnews.com/art-news/artists/marcel-dzama-capital-one-cultivist-miami-commission-1234809103/",
-      "summary": "The New York–based artist presents an immersive journey to the moon as part of a commission by Capital One and The Cultivist.",
-      "published": "2026-12-04T17:00:00+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
       "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
       "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Te",
       "published": "2026-12-04T16:42:36-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Art Basel Miami Beach May Have Dropped Meridians, But Thankfully Not Monumental Art",
-      "url": "https://www.artnews.com/list/art-news/market/art-basel-miami-beach-2026-monumental-sculpture-meridians-1234809108/",
-      "summary": "With Meridians gone and gallery booths getting bigger, monumental sculptures are scattered throughout the fair. It's a welcome change.",
-      "published": "2026-12-04T16:34:31+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your ow",
-      "published": "2026-12-04T14:27:07-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the heari",
-      "published": "2026-12-04T13:45:03-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPo",
-      "published": "2026-12-04T12:53:03-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
-      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having t",
-      "published": "2026-12-04T11:00:12-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level o",
-      "published": "2026-12-04T11:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Jensen Huang’s testimony does not compute",
-      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a p",
-      "published": "2026-12-04T10:03:43-05:00"
     },
     {
       "sourceId": "nieman",
