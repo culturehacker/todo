@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:51:05.036902+00:00",
+  "updatedAt": "2026-12-05T07:46:12.596343+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -64,6 +64,27 @@
       "published": "2026-12-04T18:52:52+00:00"
     },
     {
+      "sourceId": "verge",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do ",
+      "published": "2026-12-04T18:32:35-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including form",
+      "published": "2026-12-04T17:57:28-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Drugs aren’t good for everyone",
+      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left",
+      "published": "2026-12-04T17:57:14-05:00"
+    },
+    {
       "sourceId": "artnews",
       "title": "Every National Pavilion at the 2028 Venice Biennale Announced So Far",
       "url": "https://www.artnews.com/list/art-news/news/2028-venice-biennale-national-pavilions-1234808900/",
@@ -90,6 +111,13 @@
       "url": "https://www.artnews.com/art-news/artists/marcel-dzama-capital-one-cultivist-miami-commission-1234809103/",
       "summary": "The New York–based artist presents an immersive journey to the moon as part of a commission by Capital One and The Cultivist.",
       "published": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Te",
+      "published": "2026-12-04T16:42:36-05:00"
     },
     {
       "sourceId": "artnews",
@@ -139,34 +167,6 @@
       "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
       "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a p",
       "published": "2026-12-04T10:03:43-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
-      "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is",
-      "published": "2026-12-04T10:01:58-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Kindle is finally a great gadget",
-      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-      "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly succes",
-      "published": "2026-12-04T09:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u",
-      "published": "2026-12-04T08:57:34-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Valve’s canceled indie showcase has left some developers scrambling",
-      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
-      "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, ",
-      "published": "2026-12-04T08:00:00-05:00"
     },
     {
       "sourceId": "nieman",
