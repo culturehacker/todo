@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:29:56.812344+00:00",
+  "updatedAt": "2026-12-06T07:32:51.460576+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,34 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "Pioneer Works Cancels Annual Book Fair Press Play As Palantir Fallout Mounts",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-cancels-annual-book-fair-press-play-palantir-1234809433/",
+      "summary": "The fair was scheduled for next weekend, December 12–13.",
+      "published": "2026-12-05T21:12:57+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
+      "published": "2026-12-05T17:46:47-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac",
+      "published": "2026-12-05T15:55:57-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had",
+      "published": "2026-12-05T15:33:04-05:00"
+    },
     {
       "sourceId": "verge",
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -127,20 +155,6 @@
       "published": "2026-12-04T18:32:35-05:00"
     },
     {
-      "sourceId": "verge",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including form",
-      "published": "2026-12-04T17:57:28-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Drugs aren’t good for everyone",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left",
-      "published": "2026-12-04T17:57:14-05:00"
-    },
-    {
       "sourceId": "artnews",
       "title": "Every National Pavilion at the 2028 Venice Biennale Announced So Far",
       "url": "https://www.artnews.com/list/art-news/news/2028-venice-biennale-national-pavilions-1234808900/",
@@ -153,20 +167,6 @@
       "url": "https://www.artnews.com/art-news/news/maximum-sound-powerhouse-arts-1234809168/",
       "summary": "The lineup includes Stephen O'Malley, Merzbow, Raven Chacon, and Godspeed You! Black Emperor.",
       "published": "2026-12-04T17:32:56+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Firelei Báez to Create Next Chanel Commission at Berlin’s Hamburger Bahnhof",
-      "url": "https://www.artnews.com/art-news/news/firelei-baez-next-chanel-commission-hamburger-bahnhof-1234809124/",
-      "summary": "April 30, 2027 to January 9, 2028, the New York-based artist will display a site-specific large-scale installation in the museum’s Historische Halle.",
-      "published": "2026-12-04T17:16:27+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Te",
-      "published": "2026-12-04T16:42:36-05:00"
     },
     {
       "sourceId": "nieman",
@@ -404,7 +404,7 @@
       "title": "The Play’s The Thing",
       "url": "https://filmmakermagazine.com/134805-considerations-the-plays-the-thing/",
       "summary": "In writer-director Jesse Eisenberg’s The Debut, Julianne Moore plays Mona Friedman, a shy New Jersey housewife who auditions for a local theater production of a musical called Nosy Neighbors. Initially rebuffed by the sh",
-      "published": "2026-11-17T15:09:53+00:00"
+      "published": "2026-11-17T15:21:33+00:00"
     },
     {
       "sourceId": "filmmaker",
