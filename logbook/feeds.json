@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:11:06.581832+00:00",
+  "updatedAt": "2026-12-08T01:59:52.155678+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -29,228 +29,235 @@
   ],
   "items": [
     {
-      "sourceId": "verge",
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times n",
-      "published": "2026-12-06T20:05:21-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
-      "published": "2026-12-06T14:11:59-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The uncredited father of the CD has died",
-      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
-      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally",
-      "published": "2026-12-06T13:25:27-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools",
-      "published": "2026-12-06T11:21:15-05:00"
+      "sourceId": "artnews",
+      "title": "Trump Releases Renderings Showing Proposed Changes to Kennedy Center and Lincoln Memorial",
+      "url": "https://www.artnews.com/art-news/news/trump-new-renderings-changes-kennedy-center-lincoln-memorial-1234809682/",
+      "summary": "A federal judge ruled that the two-year closure of the Kennedy Center could move forward last week.",
+      "published": "2026-12-07T22:09:31+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Is the Left Finally Funny?",
-      "url": "https://www.artnews.com/art-in-america/features/trump-epstien-secret-handshake-guerilla-gold-statues-1234809202/",
-      "summary": "Guerilla gold statues are the Left's new aesthetic.",
-      "published": "2026-12-06T10:00:00+00:00"
+      "title": "Smithsonian Submits Slate of Board Replacements to Congress Amid Wider Battle With Trump",
+      "url": "https://www.artnews.com/art-news/news/smithsonian-submits-slate-of-board-replacements-to-congress-1234809650/",
+      "summary": "The Smithsonian Institution has submitted a slate of six nominees to fill vacancies on its Board of Regents, after months of delay.",
+      "published": "2026-12-07T22:02:51+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Why Collector Catherine Petitgas Launched Mexico’s First International Biennial",
+      "url": "https://www.artnews.com/art-news/news/catherine-petitgas-bienal-de-yucatan-interview-1234809625/",
+      "summary": "The recently opened Bienal de Yucatán aims to spotlight Merida’s art scene.",
+      "published": "2026-12-07T21:19:02+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Claire Tabouret’s Stained-Glass Windows for Notre-Dame Are Finally Here",
+      "url": "https://www.artnews.com/art-news/reviews/notre-dame-stained-glass-windows-claire-tabouret-unveiled-1234809543/",
+      "summary": "The controversial windows, bursting with joyful color, are still the subject of ongoing lawsuits.",
+      "published": "2026-12-07T20:11:10+00:00"
     },
     {
       "sourceId": "verge",
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still ",
-      "published": "2026-12-06T09:00:00-05:00"
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them o",
+      "published": "2026-12-07T19:40:03-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Billionaire Philanthropist MacKenzie Scott Gifts $1.5 M. to Another Indigenous Arts Museum",
+      "url": "https://www.artnews.com/art-news/news/mackenzie-scott-tomaquag-museum-gift-1234809541/",
+      "summary": "She previously gave $20 million to the Heard Museum in Phoenix.",
+      "published": "2026-12-07T19:28:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Phillips Stages Priciest U.S. Watch Auction Ever, at $110.1 M., Led by an F.P.Journe That Fetched $8.8 M.",
+      "url": "https://www.artnews.com/art-news/market/phillips-stages-priciest-watch-auction-ever-1234809516/",
+      "summary": "The sale was the house’s second nine-figure total, the highest in the history of auctions for timepieces.",
+      "published": "2026-12-07T19:15:36+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "We’re going to tackle the proximity paradox",
+      "url": "https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/",
+      "summary": "In the spring of 2026, Cityside Journalism Initiative worked with the Civic Information Needs Census project to do a survey of the Bay Area’s Marin County, a place we’re studying for a potential expansion of our work. Al",
+      "published": "2026-12-07T19:14:39+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "AI isn’t just a tool. It’s a team sport.",
+      "url": "https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/",
+      "summary": "On January 30, the U.S. Department of Justice released millions of files on the disgraced financier Jeffrey Epstein, a stack as high as the Empire State Building. The New York Times built an array of AI tools that allowe",
+      "published": "2026-12-07T19:14:33+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "The builder-journalist is the new creator-journalist",
+      "url": "https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/",
+      "summary": "We’ve always had builders inside the newsroom. They were the first to embrace personal computers (“The process works this way. When I sit down to write a letter or start the first draft of an article, I simply type on th",
+      "published": "2026-12-07T19:14:32+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Reality bites",
+      "url": "https://www.niemanlab.org/2026/12/reality-bites/",
+      "summary": "So we think we have journalism and AI figured out. We’ve got a summary button, a chatbot on the homepage, some nice guidelines. In the end, AI is still fancy autocomplete, full of hallucinations, writing without taste. Y",
+      "published": "2026-12-07T19:14:25+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "News organizations will finally understand the value of what they produce",
+      "url": "https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/",
+      "summary": "News doesn’t have a finance problem — it has a focus problem. We try to be too many things to too many people, and we ignore the reasons why consumers come to us. Or we produce what we think is a good idea, rather than p",
+      "published": "2026-12-07T19:14:22+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Humans will wrest editorial power from platforms",
+      "url": "https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/",
+      "summary": "At the height of Egypt’s revolution in 2011, Wael Ghonim coined the phrase “the power of the people is stronger than the people in power.” The sentiment is ancient. A decade later, I found it plastered on a wall in Notti",
+      "published": "2026-12-07T19:14:20+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Journalism exits the safe zone",
+      "url": "https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/",
+      "summary": "The media industry appears to be strolling along while moving at a record speed of change. Perhaps both things can be true: think moving walkways available at many airports. Some organizations simply stand to the side as",
+      "published": "2026-12-07T19:14:16+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "News orgs steer AI development away from Big Tech’s capture",
+      "url": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
+      "summary": "In 2027, news organizations large and small will have a decision to make: seize the moment to steer AI development away from Big Tech’s capture, or risk accelerating the collapse of the open web while our political econo",
+      "published": "2026-12-07T19:14:13+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Transparency goes mainstream",
+      "url": "https://www.niemanlab.org/2026/12/transparency-goes-mainstream/",
+      "summary": "Whenever a documentary starts with a voiceover from the director stating how he’s always been fascinated by the subject and ultimately went on a journey to find answers, I am immediately bored. I decided to watch this do",
+      "published": "2026-12-07T19:14:10+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Partisan media will compete to narrate American discontent",
+      "url": "https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/",
+      "summary": "“What happened last night was a meteor strike and an unmitigated disaster,” Benny Johnson told his podcast listeners on November 4. Johnson, who had been seen as one of the Trumpiest of right-wing podcasters, promised, “",
+      "published": "2026-12-07T19:14:08+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Cooperation is the new competition",
+      "url": "https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/",
+      "summary": "In November 2026, hundreds of thousands of people took to the streets of Prague to protest the so-called reform of Czech public service media, which opponents fear will stifle media freedom. In Switzerland, journalists a",
+      "published": "2026-12-07T19:14:05+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Newsrooms will go offline to AI-proof their audience strategy",
+      "url": "https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/",
+      "summary": "One of the great anxieties among newsrooms is how to ensure audiences actually make it to news sites, rather than bypassing them through AI summaries, avoiding them due to news fatigue, or not seeing them at all thanks t",
+      "published": "2026-12-07T19:14:01+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "La Monte Young, ‘American Mystic’ Who Masterminded Minimalist Music, Dies at 91",
+      "url": "https://www.artnews.com/art-news/news/la-monte-young-composer-dead-1234809531/",
+      "summary": "His work with long, sustained tones can reconfigure conceptions of time.",
+      "published": "2026-12-07T18:51:42+00:00"
     },
     {
       "sourceId": "verge",
-      "title": "There are too many yearly app recaps",
-      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepb",
-      "published": "2026-12-06T08:00:00-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Pioneer Works Cancels Annual Book Fair Press Play As Palantir Fallout Mounts",
-      "url": "https://www.artnews.com/art-news/news/pioneer-works-cancels-annual-book-fair-press-play-palantir-1234809433/",
-      "summary": "The fair was scheduled for next weekend, December 12–13.",
-      "published": "2026-12-05T21:12:57+00:00"
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns",
+      "published": "2026-12-07T18:51:17-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
-      "published": "2026-12-05T17:46:47-05:00"
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way,",
+      "published": "2026-12-07T18:46:01-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Vandal Scratches Baroque Painting with Key at Italian Museum",
+      "url": "https://www.artnews.com/art-news/news/vandal-damages-17th-century-baroque-painting-bologna-museum-1234809507/",
+      "summary": "The Guido Reni painting is insured at $1.3 million.",
+      "published": "2026-12-07T18:39:07+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Ex-Christie’s Head Guillaume Cerutti Reportedly Got a $5.7 M. Payout On His Way Out the Door",
+      "url": "https://www.artnews.com/art-news/news/christies-guillaume-cerutti-payout-1234809470/",
+      "summary": "The payment is called a “service recognition” payment as “compensation for loss of office.”",
+      "published": "2026-12-07T17:20:04+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Nan Goldin Calls Gaza Disclaimer at New London Exhibition ‘Outrageous and Unnecessary’",
+      "url": "https://www.artnews.com/art-news/news/nan-goldin-gaza-disclaimer-southbank-centre-exhibition-outrageous-1234809466/",
+      "summary": "In an interview, Goldin called the sign \"outrageous and unnecessary.\"",
+      "published": "2026-12-07T17:09:46+00:00"
     },
     {
       "sourceId": "verge",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac",
-      "published": "2026-12-05T15:55:57-05:00"
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new ",
+      "published": "2026-12-07T17:04:32-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had",
-      "published": "2026-12-05T15:33:04-05:00"
+      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+      "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to sho",
+      "published": "2026-12-07T16:27:55-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph",
-      "published": "2026-12-05T14:49:32-05:00"
+      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+      "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will ",
+      "published": "2026-12-07T16:06:34-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
-      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
-      "summary": "From champagne receptions and exclusive dinners to stand-up comedy and a humiliating chess defeat, three nights on the art world's most exhausting social circuit.",
-      "published": "2026-12-05T14:12:09+00:00"
+      "sourceId": "verge",
+      "title": "Amazon’s Echo Time is back down to its Black Friday price",
+      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+      "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the mo",
+      "published": "2026-12-07T15:22:14-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Two Surrealist Book Shows Set the Pleasure of Print Against Our Digital Doldrums",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/surrealist-book-moma-mfa-boston-man-ray-1234809077/",
-      "summary": "Books formed one of the foremost vehicles of Surrealist collaboration.",
-      "published": "2026-12-05T10:00:00+00:00"
+      "sourceId": "verge",
+      "title": "Kindle books are getting author commentaries",
+      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+      "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover",
+      "published": "2026-12-07T14:58:19-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Pioneer Works Faces Backlash After Hosting Palantir Holiday Party",
-      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-holiday-party-controversy-1234809225/",
-      "summary": "A part-time worker has reportedly resigned in protest, and some writers and high-profile cultural workers are criticizing the rental.",
-      "published": "2026-12-04T19:44:34+00:00"
+      "sourceId": "filmmaker",
+      "title": "Timothy Loo Takes Pedro Pascal to Cello Bootcamp",
+      "url": "https://filmmakermagazine.com/134899-timothy-loo-takes-pedro-pascal-to-cello-bootcamp/",
+      "summary": "For the winter issue of Filmmaker, we’re putting together a special section that brings readers closer to the work of various departments on films that are (or should be) in the awards conversation. To explore original s",
+      "published": "2026-12-07T14:30:02+00:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Frédéric Rouzaud of Champagne House Maison Louis Roederer on Helping Emerging Artists Find Lasting Audiences",
-      "url": "https://www.artnews.com/art-news/news/art-week-nyc-maison-louis-roederer-champagne-frederic-rouzaud-patronage-1234809069/",
-      "summary": "Rouzard, the seventh generation of his family to lead the Roederer Champagne house, started the foundation in 2011.",
-      "published": "2026-12-04T19:43:01+00:00"
+      "sourceId": "verge",
+      "title": "The PlayStation 5 is back in stock",
+      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock ",
+      "published": "2026-12-07T14:04:46-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
-      "url": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/",
-      "summary": "Rally, one of the first fractional investing platforms, had planned to convert to a publicly traded fund.",
-      "published": "2026-12-04T19:41:55+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Judge Rules That Kennedy Center Can Close for Two Years for Renovations, a ‘Win’ for Trump",
-      "url": "https://www.artnews.com/art-news/news/kennedy-center-judge-rules-closure-two-years-trump-1234809229/",
-      "summary": "Donald Trump treated the closure as a \"BIG WIN.\"",
-      "published": "2026-12-04T19:40:07+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Art Scammer Turned FBI Informant Tried—Unsuccessfully—to Avoid His Own Sentencing Hearing",
-      "url": "https://www.artnews.com/art-news/news/leslie-roberts-warhol-art-crime-miami-skipped-sentencing-1234809216/",
-      "summary": "Leslie Roberts was sentenced to nearly four years in prison for selling more than $6 million in fake Warhols from his Miami gallery.",
-      "published": "2026-12-04T18:52:52+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Every National Pavilion at the 2028 Venice Biennale Announced So Far",
-      "url": "https://www.artnews.com/list/art-news/news/2028-venice-biennale-national-pavilions-1234808900/",
-      "summary": "Whether these presentation will continue the 2026 edition’s controversies remains an open question.",
-      "published": "2026-12-04T17:41:50+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Amid the AI slop, newsrooms will embrace the weird and authentically local",
-      "url": "https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/",
-      "summary": "I predict that, in 2027, we’ll all be pahking ah cahs in Hahvid Yahd. Of course, I’m just kidding. (Everyone at Nieman Lab knows you don’t park there — unless you’re on a mission to get your car towed.) I throw that clic",
-      "published": "2026-12-03T20:22:47+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Journalism escapes the AI subsidy trap",
-      "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
-      "summary": "Running open models on hardware inside the newsroom is key to journalistic independence. 2027 is the year newsrooms will realize they need a credible plan to come off AI’s current teaser rates and terms, and build safe a",
-      "published": "2026-12-03T20:22:43+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Journalism will rebuild the apprenticeship ladder",
-      "url": "https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/",
-      "summary": "For decades, journalists learned the craft by doing it. They researched and reported. Tracked down sources. Sat through public meetings. Conducted interviews and transcribed notes. Checked facts and confirmed quotes. Wro",
-      "published": "2026-12-03T20:22:38+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Own the immaculate bit",
-      "url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
-      "summary": "The first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy. News organizations produce these every day, yet we’ve only ever sold articles made from them. The publishers wh",
-      "published": "2026-12-03T20:22:34+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Corruption reporting roars back into style",
-      "url": "https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/",
-      "summary": "When David Simon, creator of “The Wire” and former reporter, testified before Congress about the decline of local newspapers in 2009, he proclaimed that the next 10 to 15 years would be a golden era for graft in America.",
-      "published": "2026-12-03T20:22:29+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Journalists will have to prove they’re human",
-      "url": "https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/",
-      "summary": "I was scrolling through Reddit when I started to notice a trend I hadn’t seen before: Redditors were accusing each other of being bots or of using AI to write their posts. Reddit has recently become my social platform of",
-      "published": "2026-12-03T20:22:25+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Journalism and mass communication degrees morph into content creation and product management programs",
-      "url": "https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/",
-      "summary": "Over the next year, journalism and mass communication degrees will morph into content creation and product management programs. I refer to all media-related degrees: journalism, advertising, public relations, digital med",
-      "published": "2026-12-03T20:22:20+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Creator journalism will become just journalism",
-      "url": "https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/",
-      "summary": "I’ve been having a lot of flashbacks to the late 2000s, when I started teaching a class that focused on citizen journalism, blogging, and social media. One of my assigned readings as the class evolved became a piece publ",
-      "published": "2026-12-03T20:22:14+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Local news funding builds learning in",
-      "url": "https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/",
-      "summary": "Local news has wide-ranging, positive effects on the communities it serves that are broader than any one newsroom can measure. In 2027, we will start to figure out how to measure local news’ impact without burdening indi",
-      "published": "2026-12-03T20:22:11+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Journalists team up with responsible AI talent to co-author AI’s next chapter",
-      "url": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
-      "summary": "It was 2013 at The Washington Post, and while everyone was making their way to the basement for a big announcement, I was on the phone finalizing plans to spend the next year at the Stanford d.school. One year later, the",
-      "published": "2026-12-03T20:22:07+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Validation culture gets worse",
-      "url": "https://www.niemanlab.org/2026/12/validation-culture-gets-worse/",
-      "summary": "I am not sanguine about the future of news and journalism in 2027. Trends that began a while ago are going to continue that are inimical to what journalism is all about — or should be all about. These run the gamut from ",
-      "published": "2026-12-03T20:22:04+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "The next j-school class already has millions of followers",
-      "url": "https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/",
-      "summary": "On the first day of journalism school this autumn, a student asked me for advice about their content strategy. They already had a substantial following. A few weeks later, another asked me where the line between content ",
-      "published": "2026-12-03T20:22:02+00:00"
+      "sourceId": "verge",
+      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+      "summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta wor",
+      "published": "2026-12-07T13:27:31-05:00"
     },
     {
       "sourceId": "filmmaker",
@@ -412,13 +419,6 @@
       "url": "https://filmmakermagazine.com/134798-historys-nightmares/",
       "summary": "The image, at first, seems clear enough: a rocky surface viewed in monochrome through the extreme close-up of a macro lens, its worn textures providing an impressively wide range of grays. The composition centers an arra",
       "published": "2026-11-16T14:00:11+00:00"
-    },
-    {
-      "sourceId": "filmmaker",
-      "title": "Letterboxd for Sale",
-      "url": "https://filmmakermagazine.com/134785-letterboxd-for-sale/",
-      "summary": "Depending on one’s level of engagement, Letterboxd—the wildly popular film-logging and review platform, with a user base that recently topped 30 million—has two very different sides. My years of firsthand reconnaissance ",
-      "published": "2026-11-11T15:26:41+00:00"
     }
   ]
 }
