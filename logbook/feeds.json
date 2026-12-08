@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:59:52.155678+00:00",
+  "updatedAt": "2026-12-08T18:26:07.272662+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -30,52 +30,143 @@
   "items": [
     {
       "sourceId": "artnews",
-      "title": "Trump Releases Renderings Showing Proposed Changes to Kennedy Center and Lincoln Memorial",
-      "url": "https://www.artnews.com/art-news/news/trump-new-renderings-changes-kennedy-center-lincoln-memorial-1234809682/",
-      "summary": "A federal judge ruled that the two-year closure of the Kennedy Center could move forward last week.",
-      "published": "2026-12-07T22:09:31+00:00"
+      "title": "El Anatsui, Ugo Rondinone, and Monika Sosnowska Among 12 New Monumental Public Commissions for Riyadh",
+      "url": "https://www.artnews.com/art-news/news/riyadh-commissions-el-anatsui-ugo-rondinone-1234809841/",
+      "summary": "All of the pieces will join the collection of Riyadh Art.",
+      "published": "2026-12-08T18:14:31+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Smithsonian Submits Slate of Board Replacements to Congress Amid Wider Battle With Trump",
-      "url": "https://www.artnews.com/art-news/news/smithsonian-submits-slate-of-board-replacements-to-congress-1234809650/",
-      "summary": "The Smithsonian Institution has submitted a slate of six nominees to fill vacancies on its Board of Regents, after months of delay.",
-      "published": "2026-12-07T22:02:51+00:00"
+      "title": "Trump Plans to Spend $300 Million TikTok Settlement on Triumphal Arch, Ballroom and Other Construction Projects",
+      "url": "https://www.artnews.com/art-news/news/trump-plans-spend-300-million-tiktok-settlement-interiors-1234809807/",
+      "summary": "Trump's triumphal arch and other construction projects in Washington, D.C. are getting a $300 million cash injection.",
+      "published": "2026-12-08T18:13:24+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Why Collector Catherine Petitgas Launched Mexico’s First International Biennial",
-      "url": "https://www.artnews.com/art-news/news/catherine-petitgas-bienal-de-yucatan-interview-1234809625/",
-      "summary": "The recently opened Bienal de Yucatán aims to spotlight Merida’s art scene.",
-      "published": "2026-12-07T21:19:02+00:00"
+      "title": "Pioneer Works Founder Dustin Yellin Pledges to Give $85,000 Palantir Fee to Charity",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-dustin-yellin-fee-charity-1234809830/",
+      "summary": "Admitting that he made a \"mistake,\" Yellin also said he didn't \"want to blame people.\"",
+      "published": "2026-12-08T18:05:34+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Claire Tabouret’s Stained-Glass Windows for Notre-Dame Are Finally Here",
-      "url": "https://www.artnews.com/art-news/reviews/notre-dame-stained-glass-windows-claire-tabouret-unveiled-1234809543/",
-      "summary": "The controversial windows, bursting with joyful color, are still the subject of ongoing lawsuits.",
-      "published": "2026-12-07T20:11:10+00:00"
+      "title": "Germany Returns 8,000 Ancient Objects Stolen from Greece by Nazi Archaeologist",
+      "url": "https://www.artnews.com/art-news/news/germany-returns-8000-ancient-objects-greece-stolen-nazi-archaeologist-1234809804/",
+      "summary": "The artifacts, thought to be lost, were discovered in the collection of the State Museum of Prehistory in Halle.",
+      "published": "2026-12-08T17:42:30+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "German Painter Neo Rauch Blames ‘Radical Left-Wing Activism’ for the Rise of Fascism",
+      "url": "https://www.artnews.com/art-news/news/neo-rauch-left-fascism-antisemitism-1234809740/",
+      "summary": "\"I never would have thought it possible that fascism would switch sides,\" he said, claiming that the left had become antisemitic.",
+      "published": "2026-12-08T17:07:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Darren Walker to Chair Laurene Powell Jobs’s $3.4 B. Climate Foundation",
+      "url": "https://www.artnews.com/art-news/news/darren-walker-laurene-powell-jobs-climate-foundation-1234809748/",
+      "summary": "The former Ford Foundation president will join the nonprofit as it prepares to distribute $3.4 billion over the next decade.",
+      "published": "2026-12-08T16:57:51+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Sharon Stone Auctions Off Her Wardrobe, and Talks Basquiat, Lee Krasner, and Her Paintings",
+      "url": "https://www.artnews.com/art-news/artists/sharon-stone-auctions-wardrobe-basquiat-lee-krasner-art-1234809692/",
+      "summary": "More than 200 items belonging to Stone are being auctioned off at Julien’s Auctions alongside items worn by Audrey Hepburn, Prince, and Whitney Houston, as well as artworks by Banksy, Frank Sinatra, and Sylvester Stallon",
+      "published": "2026-12-08T16:27:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "New Banksy Remembers Michael Caine, Michael Jackson ‘Thriller’ Jacket Sells for Over $13 M., Notre-Dame Window Controversy Gets More Political, and More: Morning Links for December",
+      "url": "https://www.artnews.com/art-news/news/new-banksy-remembers-michael-caine-morning-links-1234809720/",
+      "summary": "Here's what we're reading this morning.",
+      "published": "2026-12-08T14:20:57+00:00"
     },
     {
       "sourceId": "verge",
-      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them o",
-      "published": "2026-12-07T19:40:03-05:00"
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creativ",
+      "published": "2026-12-08T13:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+      "url": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+      "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 million, according to V",
+      "published": "2026-12-08T12:36:25-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simp",
+      "published": "2026-12-08T12:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Apple Watch Series 12 has returned to its lowest price to date",
+      "url": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
+      "summary": "From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to",
+      "published": "2026-12-08T11:43:23-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help",
+      "published": "2026-12-08T11:00:00-05:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Billionaire Philanthropist MacKenzie Scott Gifts $1.5 M. to Another Indigenous Arts Museum",
-      "url": "https://www.artnews.com/art-news/news/mackenzie-scott-tomaquag-museum-gift-1234809541/",
-      "summary": "She previously gave $20 million to the Heard Museum in Phoenix.",
-      "published": "2026-12-07T19:28:00+00:00"
+      "title": "Art in America’s Winter Issue Features Art by Squirrels, ’90s Nostalgia, and More",
+      "url": "https://www.artnews.com/art-in-america/columns/art-in-america-winter-issue-2026-1234809551/",
+      "summary": "The issue is out from December to March.",
+      "published": "2026-12-08T11:00:00+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Phillips Stages Priciest U.S. Watch Auction Ever, at $110.1 M., Led by an F.P.Journe That Fetched $8.8 M.",
-      "url": "https://www.artnews.com/art-news/market/phillips-stages-priciest-watch-auction-ever-1234809516/",
-      "summary": "The sale was the house’s second nine-figure total, the highest in the history of auctions for timepieces.",
-      "published": "2026-12-07T19:15:36+00:00"
+      "title": "The Forgotten Social Surrealist Who Painted Our World on the Brink",
+      "url": "https://www.artnews.com/art-in-america/features/irving-norman-social-surrealist-san-jose-museum-of-art-1234809550/",
+      "summary": "Irving Norman, whose work graces the coverof our latest issue, is the subject of a show at the San José Museum of Art.",
+      "published": "2026-12-08T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Amazon’s testing delivery robots that will carry packages to your door",
+      "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+      "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front steps. The robots are ",
+      "published": "2026-12-08T09:30:34-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Roblox’s AI game-making tool is rolling out in the US",
+      "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+      "summary": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players age 9 or older who have had their age verified will be eligible to use the to",
+      "published": "2026-12-08T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+      "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
+      "summary": "Life360 is launching an Apple Watch app in the US, allowing parents to track their kids if they don't have a smartphone. With the new app, users can view the location of the Apple Watch on the Life360 Map, in addition to",
+      "published": "2026-12-08T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve str",
+      "published": "2026-12-08T08:35:49-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The year the techlash came to city council",
+      "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
+      "summary": "In town meetings across the country this year, citizens got angry - and creative. In Huntington, West Virginia, residents appeared to make enough of a ruckus in an overflow room that it shook the livestream camera. In Sa",
+      "published": "2026-12-08T08:00:00-05:00"
     },
     {
       "sourceId": "nieman",
@@ -162,102 +253,11 @@
       "published": "2026-12-07T19:14:01+00:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "La Monte Young, ‘American Mystic’ Who Masterminded Minimalist Music, Dies at 91",
-      "url": "https://www.artnews.com/art-news/news/la-monte-young-composer-dead-1234809531/",
-      "summary": "His work with long, sustained tones can reconfigure conceptions of time.",
-      "published": "2026-12-07T18:51:42+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns",
-      "published": "2026-12-07T18:51:17-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way,",
-      "published": "2026-12-07T18:46:01-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Vandal Scratches Baroque Painting with Key at Italian Museum",
-      "url": "https://www.artnews.com/art-news/news/vandal-damages-17th-century-baroque-painting-bologna-museum-1234809507/",
-      "summary": "The Guido Reni painting is insured at $1.3 million.",
-      "published": "2026-12-07T18:39:07+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Ex-Christie’s Head Guillaume Cerutti Reportedly Got a $5.7 M. Payout On His Way Out the Door",
-      "url": "https://www.artnews.com/art-news/news/christies-guillaume-cerutti-payout-1234809470/",
-      "summary": "The payment is called a “service recognition” payment as “compensation for loss of office.”",
-      "published": "2026-12-07T17:20:04+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Nan Goldin Calls Gaza Disclaimer at New London Exhibition ‘Outrageous and Unnecessary’",
-      "url": "https://www.artnews.com/art-news/news/nan-goldin-gaza-disclaimer-southbank-centre-exhibition-outrageous-1234809466/",
-      "summary": "In an interview, Goldin called the sign \"outrageous and unnecessary.\"",
-      "published": "2026-12-07T17:09:46+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Verge’s 2026 fitness and wellness gift guide",
-      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new ",
-      "published": "2026-12-07T17:04:32-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-      "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to sho",
-      "published": "2026-12-07T16:27:55-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-      "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will ",
-      "published": "2026-12-07T16:06:34-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Amazon’s Echo Time is back down to its Black Friday price",
-      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-      "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the mo",
-      "published": "2026-12-07T15:22:14-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Kindle books are getting author commentaries",
-      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-      "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover",
-      "published": "2026-12-07T14:58:19-05:00"
-    },
-    {
       "sourceId": "filmmaker",
       "title": "Timothy Loo Takes Pedro Pascal to Cello Bootcamp",
       "url": "https://filmmakermagazine.com/134899-timothy-loo-takes-pedro-pascal-to-cello-bootcamp/",
       "summary": "For the winter issue of Filmmaker, we’re putting together a special section that brings readers closer to the work of various departments on films that are (or should be) in the awards conversation. To explore original s",
       "published": "2026-12-07T14:30:02+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The PlayStation 5 is back in stock",
-      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock ",
-      "published": "2026-12-07T14:04:46-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
-      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-      "summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta wor",
-      "published": "2026-12-07T13:27:31-05:00"
     },
     {
       "sourceId": "filmmaker",
