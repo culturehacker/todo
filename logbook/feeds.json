@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:06:27.372112+00:00",
+  "updatedAt": "2026-12-12T09:34:43.434224+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -30,227 +30,227 @@
   "items": [
     {
       "sourceId": "artnews",
-      "title": "The Memphis Art Museum Has Opened Its Remarkable New Herzog & de Meuron–Designed Home. It’s Time for a Visit.",
-      "url": "https://www.artnews.com/art-news/reviews/memphis-art-museum-new-campus-opening-1234810011/",
-      "summary": "The $222 million, 123,500-square-foot cultural campus greatly expands gallery and public space for the century-old institution.",
-      "published": "2026-12-11T13:45:00+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
-      "url": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
-      "summary": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.99 ",
-      "published": "2026-12-11T10:03:52-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-      "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
-      "summary": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo Kojim",
-      "published": "2026-12-11T10:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The minimalist phones are starting to figure it out",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light ",
-      "published": "2026-12-11T10:00:00-05:00"
+      "title": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
+      "url": "https://www.artnews.com/art-in-america/features/stephen-shore-unhinged-mental-image-nypl-1234810360/",
+      "summary": "“I’m sure there are some people who are too polite to say you’re nuts” Shore told the audience.",
+      "published": "2026-12-11T23:22:05+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "In the 19th Century, This Overlooked Artist Pioneered 3D Printing",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/francois-willeme-cantor-stanford-photosculpture-solid-pictures-rodin-1234810174/",
-      "summary": "At Stanford, “Solid Pictures: Photosculpture and the Making of Modern Likeness” highlights the work of Francois Willème.",
-      "published": "2026-12-11T10:00:00+00:00"
+      "title": "Germany’s Federal Government Returns Nazi-Looted Drawing to Original Owners’ Heirs",
+      "url": "https://www.artnews.com/art-news/news/germany-returns-nazi-looted-drawing-to-heirs-berlin-dealer-1234810447/",
+      "summary": "The drawing’s original owner was forced to sell it during the Nazi era",
+      "published": "2026-12-11T23:00:10+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "Christie’s Reports Record $8.5 B. in Sales in 2026 as Art Market Recovery Gains Ground",
-      "url": "https://www.artnews.com/art-news/market/christies-2026-year-end-sales-results-art-market-recovery-1234810296/",
-      "summary": "The auction house recorded its highest annual sales total in dollar terms, with growth across every department, geographic region, and price bracket.",
-      "published": "2026-12-11T10:00:00+00:00"
+      "title": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
+      "url": "https://www.artnews.com/art-news/market/saber-sale-sothebys-doubts-napoleon-attribution-1234810452/",
+      "summary": "The auction house affirms Napoleon Bonaparte took the saber on the Battle of Marengo in 1800, but it sold for $3.4 million with fees, bellow a $5.39 million \"price upon request.\"",
+      "published": "2026-12-11T22:51:53+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Finally Open After 20 Years, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’",
+      "url": "https://www.artnews.com/art-news/reviews/guggenheim-abu-dhabi-review-frank-gehry-1234810348/",
+      "summary": "The largest Guggenheim, designed by the late Frank Gehry, is finally open. Some of its art, including the work of its Emirati anchor, is left to fend for itself.",
+      "published": "2026-12-11T20:33:43+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Collectors’ Week",
+      "url": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440/",
+      "summary": "The auction house beat its low estimate of $55.68 million, while achieving almost $85 million for 2026 in the Middle East.",
+      "published": "2026-12-11T19:59:24+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "We move past the attention economy",
+      "url": "https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/",
+      "summary": "Ten years ago, I offered the prediction that journalism would require attention innovation to succeed in a crowded and noisy media environment driven by attention economics. Today’s environment is even more crowded and n",
+      "published": "2026-12-11T19:26:20+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Let’s stop waiting for good journalism to save journalism",
+      "url": "https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/",
+      "summary": "This year was incredibly hard for journalism. I feel like we say that every year, but this was a particular year of doom and gloom. Job losses, the threat of AI, the loss of press freedom. In times like these, I remember",
+      "published": "2026-12-11T19:26:17+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "The news industry will stop worrying and learn to love AI slop",
+      "url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
+      "summary": "Every Sunday, my extended family meets for dinner. It is the purest of multi-generational conversations: the baby boomers (my mother and mother-in-law), the Gen Alpha and Gen Beta (my kids, my niece and nephew), the Gen ",
+      "published": "2026-12-11T19:26:13+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Influencers are not one thing",
+      "url": "https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/",
+      "summary": "In 2027, we need to change how we talk about social media influencers. Over the past twenty years, platforms, brands, and audiences together have created a massive ecosystem for social media production. Between 50 millio",
+      "published": "2026-12-11T19:26:11+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Nostalgic consumption of magazines",
+      "url": "https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/",
+      "summary": "Physical media hasn’t gone away. Where I live in Los Angeles, there are countless video rental stores (Whammy, Videotheque, Be Kind, CineFile, Vidots, etc.). People continue to buy and play records. Meanwhile, clothing r",
+      "published": "2026-12-11T19:26:08+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Journalism’s class divides will become harder to ignore",
+      "url": "https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/",
+      "summary": "As Americans look ahead to a new Congress in 2027 and the 2028 presidential election, the economy is likely to be front and center in their minds. From the cost of living to global economic uncertainty, many have concern",
+      "published": "2026-12-11T19:26:04+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Our journalism should outlive us",
+      "url": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+      "summary": "Before becoming a Professional Biz Person, I was a journalist for 10 years. Like a lot of former journalists, I’ve watched pretty much everything I ever wrote disappear from the internet. I can blame CMS migrations, acqu",
+      "published": "2026-12-11T19:26:00+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Journalism remains bad at self-promotion",
+      "url": "https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/",
+      "summary": "In the late aughts, as the world’s economy was cratering, journalism and the news media weren’t spared, naturally. However, the reporting on our profession by our professionals was gloomy. For good reason: Outlet after o",
+      "published": "2026-12-11T19:25:57+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Small newsrooms will redefine what AI literacy means for them",
+      "url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
+      "summary": "As we are getting inundated with synthetic content every day, journalists don’t have a choice but to upskill and learn how to identify and analyze content generated or manipulated using AI. A big newsroom may still have ",
+      "published": "2026-12-11T19:25:54+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "AI will make the best journalists even more essential",
+      "url": "https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/",
+      "summary": "In 2025, I took a year off from journalism to get a master’s in organizational social psychology. How do we process professional change? What drives new skill acquisition? I wrote my dissertation on investigative journal",
+      "published": "2026-12-11T19:25:51+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Bet on the builders. Your future depends on it.",
+      "url": "https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/",
+      "summary": "There was a baseball player I knew for a summer in Connecticut about 20 years ago when I did an internship for a summer college wood-bat league team. He was from Massachusetts, coming off an arm injury and holding onto t",
+      "published": "2026-12-11T19:25:49+00:00"
+    },
+    {
+      "sourceId": "nieman",
+      "title": "Local public media organizations come together",
+      "url": "https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/",
+      "summary": "Just over a year after the rescission of federal funding for public media and subsequent closure of the Corporation for Public Broadcasting (CPB), there are two possible paths. Down one path, we see the decentralized, ne",
+      "published": "2026-12-11T19:25:45+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Religious Extremists Vandalize a Lubaina Himid Installation in Paris",
+      "url": "https://www.artnews.com/art-news/news/religious-extremists-vandalize-lubaina-himid-installation-paris-1234810430/",
+      "summary": "The group posted a video of themselves removing Himid’s artwork from its display in a Paris chapel, because they claimed it was “blasphemous” and showed “giant vaginas.”",
+      "published": "2026-12-11T19:23:33+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Emmanuel Macron Fires President of Marseille’s MuCEM After Official Investigations Put the Institution ‘at Risk’",
+      "url": "https://www.artnews.com/art-news/news/emmanuel-macron-fires-president-marseilles-mucem-museum-1234810421/",
+      "summary": "Pierre-Olivier Costa and his deputy director were accused of sexual and moral harassment.",
+      "published": "2026-12-11T19:16:50+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Kennedy Center Offered Donors Access to Trump Administration, Documents Show",
+      "url": "https://www.artnews.com/art-news/news/kennedy-center-trump-administration-donor-access-1234810418/",
+      "summary": "Democratic lawmakers are seeking records of foreign contributions to the performing arts center following revelations that it pitched access to administration officials as a benefit for wealthy donors.",
+      "published": "2026-12-11T19:13:09+00:00"
     },
     {
       "sourceId": "verge",
-      "title": "Android Auto’s big redesign is starting to roll out",
-      "url": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
-      "summary": "The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, who say they're enrolled in the Android Auto beta, spotted the new design taking over their car's in",
-      "published": "2026-12-11T09:52:05-05:00"
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach",
+      "published": "2026-12-11T18:13:05-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "Everything looks like GTA VI now",
-      "url": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
-      "summary": "Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game. Maybe you're more aware of the pol",
-      "published": "2026-12-11T09:00:00-05:00"
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the fro",
+      "published": "2026-12-11T16:30:00-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Before the Palantir Party, Pioneer Works’s Dustin Yellin Spent a Decade Courting Silicon Valley",
+      "url": "https://www.artnews.com/art-news/news/palantir-party-pioneer-workss-dustin-yellin-silicon-valley-1234810385/",
+      "summary": "Yellin's bizarre recent interviews, and the Palantir blowback, have pushed the artist and Pioneer Works into the spotlight in a way unusual for both.",
+      "published": "2026-12-11T15:52:06+00:00"
     },
     {
       "sourceId": "verge",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of ",
-      "published": "2026-12-11T08:00:00-05:00"
+      "title": "Matic is making a robot with arms",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagl",
+      "published": "2026-12-11T15:46:00-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Lubaina Himid Installation Vandalized, Christie’s Closing 2026 with $8.6 B. Global Sales, Pierre-Olivier Costa Ousted from Marseille Museum, and More: Morning Links for December 11",
+      "url": "https://www.artnews.com/art-news/news/lubaina-himid-art-vandalized-pierre-olivier-costa-ousted-1234810352/",
+      "summary": "Here's what we're reading this morning.",
+      "published": "2026-12-11T15:30:00+00:00"
     },
     {
       "sourceId": "verge",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to",
-      "published": "2026-12-11T08:00:00-05:00"
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your ow",
+      "published": "2026-12-11T15:00:00-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "2026 was a year for the film nerds",
-      "url": "https://www.theverge.com/entertainment/1048359/film-2026",
-      "summary": "Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along with dangers we're not ev",
-      "published": "2026-12-11T07:00:00-05:00"
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, ",
+      "published": "2026-12-11T15:00:00-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6t",
-      "published": "2026-12-11T04:07:13-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Rodin’s Long-Hidden ‘Thinker’ Sold for €7.2 M. in Geneva, Below High Estimate",
-      "url": "https://www.artnews.com/art-news/news/rodin-long-hidden-thinker-sold-7-2-m-below-high-estimate-1234810339/",
-      "summary": "The auction record for The Thinker was set in 2013, when Sotheby’s sold a cast made in the first half of 1906 for $15.3 million.",
-      "published": "2026-12-11T01:25:34+00:00"
+      "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+      "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns ab",
+      "published": "2026-12-11T14:55:45-05:00"
     },
     {
       "sourceId": "verge",
-      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the a",
-      "published": "2026-12-10T21:57:18-05:00"
+      "title": "Amazon’s newest Kindles just received their first big discount",
+      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+      "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. M",
+      "published": "2026-12-11T14:05:53-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Spoken Word Artist Simeon Barclay Wins 2026 Turner Prize",
-      "url": "https://www.artnews.com/art-news/news/2026-turner-prize-spoken-word-artist-simeon-barclay-1234810303/",
-      "summary": "Barclay takes home a £25,000 ($33,800) award for the prize.",
-      "published": "2026-12-10T21:47:46+00:00"
+      "sourceId": "verge",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into ",
+      "published": "2026-12-11T14:00:00-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "V&A Director Backs Legal Review That Could Pave Way for Return of Parthenon Marbles",
-      "url": "https://www.artnews.com/art-news/news/va-director-tristram-hunt-parthenon-marbles-restitution-legal-review-1234810290/",
-      "summary": "A review of British charity law could remove legal barriers preventing national museums from returning contested objects.",
-      "published": "2026-12-10T21:10:59+00:00"
+      "sourceId": "verge",
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows ",
+      "published": "2026-12-11T13:10:38-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Gold Ritual Offerings Made by Indigenous Musica People Revealed to Have Been Made by Multiple People Over Generations",
-      "url": "https://www.artnews.com/art-news/news/gold-ritual-offerings-indigenous-musica-people-discovery-1234810278/",
-      "summary": "The figurines, known as tunjos, were discovered in three ceramic vessels in Colombia.",
-      "published": "2026-12-10T20:52:29+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "A Trump Official Says the State Department Is Ensuring ‘Artistic Excellence,’ Not DEI, Reigns at the National Gallery of Art",
-      "url": "https://www.artnews.com/art-news/news/trump-official-artistic-excellence-national-gallery-art-dei-1234810260/",
-      "summary": "The undersecretary of state for public diplomacy says that Marco Rubio delegated this project to her.",
-      "published": "2026-12-10T19:52:19+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Pioneer Works’s Canceled Book Fair Rebrands as Playback, Secures New Venue in Red Hook",
-      "url": "https://www.artnews.com/art-news/news/pioneer-works-cancelled-book-fair-press-play-playback-1234810250/",
-      "summary": "Playback is being co-organized by the Vera List Center for Art and Politics at the New School.",
-      "published": "2026-12-10T19:39:19+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Art Institute of Chicago Returns Looted Cambodian Bronze Linked to Trafficker Douglas Latchford",
-      "url": "https://www.artnews.com/art-news/news/art-institute-of-chicago-returns-looted-cambodian-bronze-1234810232/",
-      "summary": "The six-inch-tall bronze, which depicts the wrathful Buddhist deity Hevajra, was illegally removed from Cambodia in the 1990s.",
-      "published": "2026-12-10T19:28:18+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Another AI future is possible",
-      "url": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
-      "summary": "It’s Tuesday night, and Carol is staring at her phone, as usual. She’s stopped doomscrolling and is trying to get some things done, talking to her favorite AI chatbot. She overheard somebody on the bus that day say the c",
-      "published": "2026-12-10T19:19:12+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Subscriptions stop being about access",
-      "url": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
-      "summary": "The whole concept of subscribing in the media space has been built around access to journalism, to the point that the very first thing that comes to mind when publishers decide to move towards reader revenue is a paywall",
-      "published": "2026-12-10T19:19:09+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "A Watergate moment for sports journalism",
-      "url": "https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/",
-      "summary": "The biggest moment in sports journalism this year happened on September 2. That was the day the NBA suspended L.A. Clippers owner Steve Ballmer for a year and fined the team $30 million for scheming to circumvent the lea",
-      "published": "2026-12-10T19:19:05+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Newsrooms’ bad romance with prediction markets",
-      "url": "https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/",
-      "summary": "With apologies to Lady Gaga, there’s really only one way to put it: The news industry keeps getting caught in one bad romance after another. This time, prediction markets are the latest infatuation. This is the year the ",
-      "published": "2026-12-10T19:18:59+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "We’ll see a for-profit boom in local news",
-      "url": "https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/",
-      "summary": "Local news remains in crisis, as it has been now for decades. In 2027, I think we’ll see more local outlets experimenting with for-profit and hybrid models as they search for a sustainable approach. When my co-founders a",
-      "published": "2026-12-10T19:18:56+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Something wild needs to happen",
-      "url": "https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/",
-      "summary": "I live in San Francisco, and it’s a curious thing to work in journalism while a gold rush in tech is happening around you. Journalism is steeped in tradition and historically slow to change. Tech, specifically AI, keeps ",
-      "published": "2026-12-10T19:18:53+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Newsrooms will use simulation intelligence to predict audience behavior",
-      "url": "https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/",
-      "summary": "Humans have had a perpetual fascination with predicting the future. From Minority Report in 2002 to Black Mirror in 2025, we’ve continued to evolve our relationship with what technology can predict about our world tomorr",
-      "published": "2026-12-10T19:18:51+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Independence needs a new definition",
-      "url": "https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/",
-      "summary": "Ten years ago, when Chance the Rapper made history at the Grammys as an independent artist, he offered an important distinction: independence is about freedom, not about doing everything yourself. The media industry coul",
-      "published": "2026-12-10T19:18:44+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "“Local” will really mean local",
-      "url": "https://www.niemanlab.org/2026/12/local-will-really-mean-local/",
-      "summary": "Three years ago, at a Newsgeist gathering in Phoenix, organizers asked us to suggest a provocative question for a potential break-out discussion. Mine was: “Is ‘statewide’ really local?” Throughout my 24 years of startin",
-      "published": "2026-12-10T19:18:41+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Media companies move past “storytelling” to the next level: closeness",
-      "url": "https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/",
-      "summary": "In 2004, tech journalist Tom Foremski left the Financial Times to start Silicon Valley Watcher. He describes himself as the “first journalist to leave a major newspaper to become a journalist blogger.” In 2009, he publis",
-      "published": "2026-12-10T19:18:40+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Establishment media will court the right",
-      "url": "https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/",
-      "summary": "At least two national surveys in 2026 showed an increase in Americans’ trust in the news media, including among Republicans. That’s rare, but it does appear in the polling now and then. While this uptick may be encouragi",
-      "published": "2026-12-10T19:18:37+00:00"
-    },
-    {
-      "sourceId": "nieman",
-      "title": "Dear Google: Can we talk?",
-      "url": "https://www.niemanlab.org/2026/12/dear-google-can-we-talk/",
-      "summary": "I’ve been thinking about us and our future for a while now. I was hoping things would get better. But after all these years, it’s clear that this relationship has run its course. We did things the way that you wanted, th",
-      "published": "2026-12-10T19:18:35+00:00"
+      "sourceId": "verge",
+      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Goo",
+      "published": "2026-12-11T13:09:24-05:00"
     },
     {
       "sourceId": "filmmaker",
