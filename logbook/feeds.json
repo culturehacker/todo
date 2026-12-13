@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:34:43.434224+00:00",
+  "updatedAt": "2026-12-13T04:26:31.539608+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,69 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "verge",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm",
+      "published": "2026-12-12T14:13:02-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accid",
+      "published": "2026-12-12T13:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed",
+      "published": "2026-12-12T12:24:57-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bi",
+      "published": "2026-12-12T12:20:14-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he",
+      "published": "2026-12-12T11:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the propo",
+      "published": "2026-12-12T10:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course",
+      "published": "2026-12-12T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Time to get back into Fortnite",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This ",
+      "published": "2026-12-12T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of pro",
+      "published": "2026-12-12T07:00:00-05:00"
+    },
     {
       "sourceId": "artnews",
       "title": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
@@ -176,13 +239,6 @@
       "published": "2026-12-11T18:13:05-05:00"
     },
     {
-      "sourceId": "verge",
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the fro",
-      "published": "2026-12-11T16:30:00-05:00"
-    },
-    {
       "sourceId": "artnews",
       "title": "Before the Palantir Party, Pioneer Works’s Dustin Yellin Spent a Decade Courting Silicon Valley",
       "url": "https://www.artnews.com/art-news/news/palantir-party-pioneer-workss-dustin-yellin-silicon-valley-1234810385/",
@@ -190,67 +246,11 @@
       "published": "2026-12-11T15:52:06+00:00"
     },
     {
-      "sourceId": "verge",
-      "title": "Matic is making a robot with arms",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagl",
-      "published": "2026-12-11T15:46:00-05:00"
-    },
-    {
       "sourceId": "artnews",
       "title": "Lubaina Himid Installation Vandalized, Christie’s Closing 2026 with $8.6 B. Global Sales, Pierre-Olivier Costa Ousted from Marseille Museum, and More: Morning Links for December 11",
       "url": "https://www.artnews.com/art-news/news/lubaina-himid-art-vandalized-pierre-olivier-costa-ousted-1234810352/",
       "summary": "Here's what we're reading this morning.",
       "published": "2026-12-11T15:30:00+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your ow",
-      "published": "2026-12-11T15:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, ",
-      "published": "2026-12-11T15:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-      "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns ab",
-      "published": "2026-12-11T14:55:45-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Amazon’s newest Kindles just received their first big discount",
-      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-      "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. M",
-      "published": "2026-12-11T14:05:53-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into ",
-      "published": "2026-12-11T14:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "This is Microsoft’s new Windows 11 wallpaper",
-      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows ",
-      "published": "2026-12-11T13:10:38-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-      "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Goo",
-      "published": "2026-12-11T13:09:24-05:00"
     },
     {
       "sourceId": "filmmaker",
