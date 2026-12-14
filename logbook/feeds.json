@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:36:11.691964+00:00",
+  "updatedAt": "2026-12-14T14:04:38.658358+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,34 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "Beeple’s Next Generation of Robots Just Wants You to Feel Good About Yourself",
+      "url": "https://www.artnews.com/art-news/market/beeple-regular-humans-robots-art-basel-qatar-2027-1234810504/",
+      "summary": "Debuting at Art Basel Qatar, the artist’s Regular Humans installation explores AI’s peculiar personality and our appetite for its affection.",
+      "published": "2026-12-14T12:00:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "The Most Expensive Works by Paul Cezanne Ever Sold at Auction",
+      "url": "https://www.artnews.com/list/art-news/artists/paul-cezanne-most-expensive-works-ever-auctioned-1234809632/",
+      "summary": "Paul Cezanne is widely regarded as a pivotal figure whose experiments with form, color, and perspective paved the way for modern art",
+      "published": "2026-12-14T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The best games of 2026",
+      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to",
+      "published": "2026-12-14T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing ",
+      "published": "2026-12-14T05:36:50-05:00"
+    },
     {
       "sourceId": "verge",
       "title": "Justice made more music for GTA VI than the rest of their albums combined",
@@ -83,20 +111,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm",
       "published": "2026-12-12T14:13:02-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accid",
-      "published": "2026-12-12T13:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed",
-      "published": "2026-12-12T12:24:57-05:00"
     },
     {
       "sourceId": "artnews",
@@ -237,20 +251,6 @@
       "url": "https://www.artnews.com/art-news/news/kennedy-center-trump-administration-donor-access-1234810418/",
       "summary": "Democratic lawmakers are seeking records of foreign contributions to the performing arts center following revelations that it pitched access to administration officials as a benefit for wealthy donors.",
       "published": "2026-12-11T19:13:09+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Before the Palantir Party, Pioneer Works’s Dustin Yellin Spent a Decade Courting Silicon Valley",
-      "url": "https://www.artnews.com/art-news/news/palantir-party-pioneer-workss-dustin-yellin-silicon-valley-1234810385/",
-      "summary": "Yellin's bizarre recent interviews, and the Palantir blowback, have pushed the artist and Pioneer Works into the spotlight in a way unusual for both.",
-      "published": "2026-12-11T15:52:06+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Lubaina Himid Installation Vandalized, Christie’s Closing 2026 with $8.6 B. Global Sales, Pierre-Olivier Costa Ousted from Marseille Museum, and More: Morning Links for December 11",
-      "url": "https://www.artnews.com/art-news/news/lubaina-himid-art-vandalized-pierre-olivier-costa-ousted-1234810352/",
-      "summary": "Here's what we're reading this morning.",
-      "published": "2026-12-11T15:30:00+00:00"
     },
     {
       "sourceId": "filmmaker",
