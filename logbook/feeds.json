@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:52:20.023137+00:00",
+  "updatedAt": "2026-12-17T13:04:34.388805+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,34 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "A Jörg Immendorff Retrospective Pairs Orgiastic Canvases with Existential Questions",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/jorg-immendorff-retrospective-dusseldorf-kunstpalast-1234810984/",
+      "summary": "The show offers an occasion to reflect on questions that are genuinely timeless.",
+      "published": "2026-12-17T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the",
+      "published": "2026-12-17T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Tesla spent 2026 quietly quitting the car business",
+      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-",
+      "published": "2026-12-17T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three p",
+      "published": "2026-12-17T06:26:21-05:00"
+    },
     {
       "sourceId": "artnews",
       "title": "Miu Miu Cancels LACMA Film Event After Report Reveals Trustee’s Ties to Jeffrey Epstein",
@@ -90,13 +118,6 @@
       "url": "https://www.artnews.com/art-news/news/gwangju-biennale-2026-china-taiwain-ceo-resignation-1234810884/",
       "summary": "The fallout with China continues.",
       "published": "2026-12-16T17:53:32+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Trump Is Commissioning Colossal Statues From a French ‘Classical Futurist’ Collective",
-      "url": "https://www.artnews.com/art-news/news/trump-is-commissioning-colossal-statues-from-a-french-classical-futurist-collective-1234810890/",
-      "summary": "The group, Atelier Missor, is also behind the 50-foot statue of Prometheus towering over SpaceX’s Starbase site in Texas.",
-      "published": "2026-12-16T17:05:38+00:00"
     },
     {
       "sourceId": "nieman",
@@ -230,27 +251,6 @@
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris ",
       "published": "2026-12-16T13:20:59-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for ",
-      "published": "2026-12-16T13:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting s",
-      "published": "2026-12-16T12:26:06-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most ",
-      "published": "2026-12-16T11:33:19-05:00"
     },
     {
       "sourceId": "filmmaker",
