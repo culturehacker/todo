@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:04:02.951471+00:00",
+  "updatedAt": "2026-12-17T05:52:20.023137+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "Miu Miu Cancels LACMA Film Event After Report Reveals Trustee’s Ties to Jeffrey Epstein",
+      "url": "https://www.artnews.com/art-news/news/lacma-film-events-canceled-steve-tisch-jeffrey-epstein-1234810980/",
+      "summary": "The nonprofit Film Independent also nixed a planned event.",
+      "published": "2026-12-16T23:08:02+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Auction Houses Chase Younger Collectors With Pop Culture, Diamonds, and Film-Style Marketing",
+      "url": "https://www.artnews.com/art-news/market/collectors-super-provenance-luxury-at-auction-houses-1234810924/",
+      "summary": "As collecting habits change and spread into categories beyond fine art, the auction houses' client bases have begun to shift.",
+      "published": "2026-12-16T22:17:19+00:00"
+    },
     {
       "sourceId": "artnews",
       "title": "Trump Allies Scheme to Enable Approval of Lincoln Memorial Promenade Before Democrats Take Control of Congress",
@@ -169,13 +183,6 @@
       "published": "2026-12-16T16:58:33+00:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Can a Curator Chase Celebrity Clout Without Killing Her Soul?",
-      "url": "https://www.artnews.com/art-in-america/columns/hard-truths-curator-celebrity-clout-1234810727/",
-      "summary": "Advice columnists Chen & Lampert deliver hard truths.",
-      "published": "2026-12-16T16:35:29+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "This compact 45W power bank with two built-in cables is down to $30",
       "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
@@ -202,13 +209,6 @@
       "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
       "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds",
       "published": "2026-12-16T14:45:40-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Painter Sues Hallmark over Christmas Movie, Alleging That His Artwork Was Used Without Permission",
-      "url": "https://www.artnews.com/art-news/news/painter-sues-hallmark-christmas-movie-portrait-1234810872/",
-      "summary": "Michael Shane Neal has previously painted George H. W. Bush, John Lewis, and others.",
-      "published": "2026-12-16T14:35:11+00:00"
     },
     {
       "sourceId": "verge",
