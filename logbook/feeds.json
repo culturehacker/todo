@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:23:11.572897+00:00",
+  "updatedAt": "2026-12-18T12:45:23.381437+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,41 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "Far From London, Devon and Cornwall’s Art Scenes Continue to Thrive Despite Financial Pressures",
+      "url": "https://www.artnews.com/art-news/artists/tate-st-ives-devon-cornwalls-art-scenes-challenges-1234810795/",
+      "summary": "Tate St Ives is the region's biggest cultural institution.",
+      "published": "2026-12-18T10:40:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Franz West, Art History’s Mama’s Boy",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/franz-west-jubilee-wien-city-albertina-modern-meyer-keiner-studio-vienna-1234811026/",
+      "summary": "Vienna’s Franz West jubilee is a sprawling, four-venue affair—and centers his mom.",
+      "published": "2026-12-18T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared t",
+      "published": "2026-12-18T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driv",
+      "published": "2026-12-18T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment ",
+      "published": "2026-12-18T06:55:56-05:00"
+    },
     {
       "sourceId": "artnews",
       "title": "MoMA Store Employee Sues Museum, Alleging Disability Discrimination",
@@ -113,20 +148,6 @@
       "published": "2026-12-17T18:04:20-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "MacKenzie Scott Donated $8.5 M. to First Americans Museum in Oklahoma City",
-      "url": "https://www.artnews.com/art-news/news/mackenzie-scott-donation-first-americans-museum-1234811046/",
-      "summary": "It counts as the largest private gift in the museum's history.",
-      "published": "2026-12-17T17:55:03+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Tom Sachs Sued over Nike Collaboration’s Use of ‘Ten Bullets’ Design",
-      "url": "https://www.artnews.com/art-news/news/tom-sachs-sued-nike-ten-bullets-john-furgason-1234810978/",
-      "summary": "Artist and designer John Furgason has claimed that Sachs does not own the copyright to the work.",
-      "published": "2026-12-17T17:14:51+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
       "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
@@ -146,27 +167,6 @@
       "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
       "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireles",
       "published": "2026-12-17T16:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cord",
-      "published": "2026-12-17T15:15:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air",
-      "published": "2026-12-17T14:15:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information ma",
-      "published": "2026-12-17T13:53:08-05:00"
     },
     {
       "sourceId": "nieman",
