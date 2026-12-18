@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:04:45.536924+00:00",
+  "updatedAt": "2026-12-18T05:23:11.572897+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,27 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "MoMA Store Employee Sues Museum, Alleging Disability Discrimination",
+      "url": "https://www.artnews.com/art-news/news/moma-store-employee-sues-museum-disability-discrimination-1234811113/",
+      "summary": "The suit alleges discrimination, failure to accommodate, retaliation, and a hostile work environment.",
+      "published": "2026-12-17T22:35:55+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "At the Jewish Museum, Ruth Patir Is More Than the Artist Who Closed Israel’s Venice Pavilion",
+      "url": "https://www.artnews.com/art-news/reviews/jewish-museum-ruth-patir-closed-israel-venice-pavilion-1234811051/",
+      "summary": "Titled \"(M)otherland\", the exhibition explores archaeology, fertility, and technology in the Israeli state.",
+      "published": "2026-12-17T22:10:35+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e",
+      "published": "2026-12-17T21:01:55-05:00"
+    },
     {
       "sourceId": "artnews",
       "title": "Phillips Records $1.3 B. in Global Sales for 2026, Driven by Watches and Young Collectors",
@@ -71,6 +92,27 @@
       "published": "2026-12-17T19:33:16+00:00"
     },
     {
+      "sourceId": "verge",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has bee",
+      "published": "2026-12-17T18:52:44-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has",
+      "published": "2026-12-17T18:05:35-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part o",
+      "published": "2026-12-17T18:04:20-05:00"
+    },
+    {
       "sourceId": "artnews",
       "title": "MacKenzie Scott Donated $8.5 M. to First Americans Museum in Oklahoma City",
       "url": "https://www.artnews.com/art-news/news/mackenzie-scott-donation-first-americans-museum-1234811046/",
@@ -99,25 +141,11 @@
       "published": "2026-12-17T16:56:23-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Trump Eyes Washington’s Red Cross HQ for ‘Trump Library Museum’ or White House Expansion",
-      "url": "https://www.artnews.com/art-news/news/trump-red-cross-hq-trump-library-museum-white-house-1234811012/",
-      "summary": "Congress financed the construction of the building and mandated it as the permanent home of the relief organization.",
-      "published": "2026-12-17T16:40:32+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "I’ve tested many Switch 2 controllers, and these are the best",
       "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
       "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireles",
       "published": "2026-12-17T16:00:00-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Miu Miu Cancels LACMA Film Event After Trustee’s Epstein Ties, Price of Visiting Da Vinci’s ‘Last Supper’ to Jump, and More: Morning Links for December 17, 2026",
-      "url": "https://www.artnews.com/art-news/news/miu-miu-cancels-lacma-film-event-price-da-vinci-last-supper-1234810998/",
-      "summary": "Here's what we're reading this morning.",
-      "published": "2026-12-17T15:58:00+00:00"
     },
     {
       "sourceId": "verge",
@@ -223,34 +251,6 @@
       "url": "https://www.niemanlab.org/2026/12/irl-journalism-will-be-premium/",
       "summary": "In 2027, IRL, in real life, will be at a premium. Right now, we are stuck in the uncanny valley of AI slop. Every image, every clip, every voice now comes with a question we never used to have to ask: Is this real? Peopl",
       "published": "2026-12-17T13:44:48+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu",
-      "published": "2026-12-17T13:12:25-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month",
-      "published": "2026-12-17T13:12:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-      "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-      "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. Yo",
-      "published": "2026-12-17T11:32:31-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Halide camera app is now faster at capturing photos",
-      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-      "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that sk",
-      "published": "2026-12-17T10:50:56-05:00"
     },
     {
       "sourceId": "filmmaker",
