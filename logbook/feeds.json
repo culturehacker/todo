@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:12:24.542860+00:00",
+  "updatedAt": "2026-12-19T12:07:06.392499+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,13 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
+      "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/",
+      "summary": "A curator, author, and MacArthur “Genius,” whose memoir is out now, singles out a revelatory artist.",
+      "published": "2026-12-19T10:00:00+00:00"
+    },
     {
       "sourceId": "artnews",
       "title": "Belgian Authorities Seize Thousands of Artworks in Suspected International Forgery Ring",
@@ -202,13 +209,6 @@
       "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
       "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET",
       "published": "2026-12-18T14:01:12-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "How Alex Da Corte Reimagined Marisol’s ‘The Party’ as a Stop-Motion Animation Opera",
-      "url": "https://www.artnews.com/art-news/artists/alex-da-corte-stop-motion-animation-opera-the-party-marisol-1234811076/",
-      "summary": "Da Corte’s opera is currently on view at the Buffalo AKG Art Museum, which owns Marisol's archive.",
-      "published": "2026-12-18T14:00:00+00:00"
     },
     {
       "sourceId": "verge",
