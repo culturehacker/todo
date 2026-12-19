@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:04:33.898924+00:00",
+  "updatedAt": "2026-12-19T21:18:09.687285+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,13 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "verge",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting s",
+      "published": "2026-12-19T13:00:00-05:00"
+    },
     {
       "sourceId": "verge",
       "title": "The Verge’s 2026 holiday gift guide for kids",
@@ -244,13 +251,6 @@
       "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
       "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET",
       "published": "2026-12-18T14:01:12-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plu",
-      "published": "2026-12-18T10:21:38-05:00"
     },
     {
       "sourceId": "filmmaker",
