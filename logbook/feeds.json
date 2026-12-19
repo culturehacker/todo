@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:58:58.864104+00:00",
+  "updatedAt": "2026-12-19T05:12:24.542860+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -43,6 +43,13 @@
       "published": "2026-12-18T19:07:27+00:00"
     },
     {
+      "sourceId": "verge",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of",
+      "published": "2026-12-18T18:47:42-05:00"
+    },
+    {
       "sourceId": "artnews",
       "title": "Guggenheim Museum Lays Off 14 Percent of Staff Days After Abu Dhabi Museum Opening",
       "url": "https://www.artnews.com/art-news/news/guggenheim-museum-layoffs-abu-dhabi-opening-1234811211/",
@@ -55,6 +62,20 @@
       "url": "https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180/",
       "summary": "The collection also includes works by Andy Warhol, Piet Mondrian, and Les Lalanne.",
       "published": "2026-12-18T18:17:09+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive ",
+      "published": "2026-12-18T18:04:08-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department",
+      "published": "2026-12-18T17:37:33-05:00"
     },
     {
       "sourceId": "artnews",
@@ -230,27 +251,6 @@
       "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
       "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platf",
       "published": "2026-12-18T09:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
-      "published": "2026-12-18T08:00:03-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "In 2026, we asked what TVs were really doing with our data",
-      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared t",
-      "published": "2026-12-18T07:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driv",
-      "published": "2026-12-18T07:00:00-05:00"
     },
     {
       "sourceId": "filmmaker",
