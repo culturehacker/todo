@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:21:46.783620+00:00",
+  "updatedAt": "2026-12-20T21:36:59.678331+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,13 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "verge",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your ow",
+      "published": "2026-12-20T13:00:00-05:00"
+    },
     {
       "sourceId": "artnews",
       "title": "John Berger’s Little-Known Art Takes Over Two Museums",
@@ -118,13 +125,6 @@
       "url": "https://www.artnews.com/art-news/news/ideas-tackle-arts-affordability-crisis-report-new-york-1234811185/",
       "summary": "The Center for an Urban Future says there is no time to lose if New York is to remain a great place to create culture, not just experience it.",
       "published": "2026-12-18T19:07:27+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of",
-      "published": "2026-12-18T18:47:42-05:00"
     },
     {
       "sourceId": "artnews",
