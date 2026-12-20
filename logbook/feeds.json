@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:59:48.802560+00:00",
+  "updatedAt": "2026-12-20T12:16:29.459760+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "John Berger’s Little-Known Art Takes Over Two Museums",
+      "url": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556/",
+      "summary": "“Far from dragging politics into art,” Berger said, “art has dragged me into politics.”",
+      "published": "2026-12-20T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of grou",
+      "published": "2026-12-20T06:59:15-05:00"
+    },
     {
       "sourceId": "verge",
       "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
@@ -237,20 +251,6 @@
       "url": "https://www.artnews.com/art-news/news/manhattan-multiplier-borough-president-new-york-museums-1234811027/",
       "summary": "Institutions ranging from the Metropolitan Museum of Art to the Museum of Chinese in America and El Museo del Barrio leveraged funds from the new borough president.",
       "published": "2026-12-18T15:21:16+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Kanal, a 430,000-Square-Foot Art Complex in Brussels, Is Finally Here, and It’s a Triumph. Can It Last?",
-      "url": "https://www.artnews.com/art-news/news/kanal-art-complex-brussels-here-and-a-triumph-can-it-last-1234811121/",
-      "summary": "The vast space is impressive in its scale and offerings. But its finances may be a problem.",
-      "published": "2026-12-18T15:13:32+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET",
-      "published": "2026-12-18T14:01:12-05:00"
     },
     {
       "sourceId": "filmmaker",
