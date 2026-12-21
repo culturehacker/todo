@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:36:59.678331+00:00",
+  "updatedAt": "2026-12-21T05:40:19.724769+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,13 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "verge",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon",
+      "published": "2026-12-20T21:03:04-05:00"
+    },
     {
       "sourceId": "verge",
       "title": "The Verge’s 2026 holiday gift guide",
@@ -104,13 +111,6 @@
       "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
       "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside refe",
       "published": "2026-12-19T09:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This we",
-      "published": "2026-12-19T08:00:00-05:00"
     },
     {
       "sourceId": "artnews",
