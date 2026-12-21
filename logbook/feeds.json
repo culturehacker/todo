@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:40:19.724769+00:00",
+  "updatedAt": "2026-12-21T15:20:42.235519+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,55 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "Decade-Long Legal Dispute Over Alphonse Mucha’s ‘Slav Epic’ Comes to an End",
+      "url": "https://www.artnews.com/art-news/news/alphonse-mucha-slav-epic-prague-legal-dispute-settlement-1234811355/",
+      "summary": "Nearly a century after he gave the 20 paintings to Prague, the city has agreed to build them a permanent home.",
+      "published": "2026-12-21T15:19:10+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Saint Louis Art Museum’s Impressionism Show Closes After Bird Enters Galleries",
+      "url": "https://www.artnews.com/art-news/news/saint-louis-art-museum-impressionism-show-closed-bird-1234811346/",
+      "summary": "\"We are working to safely locate and remove it as quickly as possible,\" the museum said.",
+      "published": "2026-12-21T14:47:08+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "‘Sleeper’ Sienese Panels Looted by Nazis Head to Christie’s, Collector Roman Abramovich Aided Kremlin With Money-Laundering, and More: Morning Links for December 21, 2026",
+      "url": "https://www.artnews.com/art-news/news/sleeper-sienese-panels-looted-by-nazis-head-to-christies-1234811343/",
+      "summary": "Here's what we're reading this morning.",
+      "published": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Yayoi Kusama Was Extraordinarily Popular, But Her Contributions to Art History Are Still Overlooked",
+      "url": "https://www.artnews.com/art-in-america/columns/yayoi-kusama-appreciation-popular-overlooked-archive-1234811215/",
+      "summary": "She kept a meticulous archive that could change how we think about postwar art.",
+      "published": "2026-12-21T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh",
+      "published": "2026-12-21T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, ",
+      "published": "2026-12-21T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known ab",
+      "published": "2026-12-21T06:53:59-05:00"
+    },
     {
       "sourceId": "verge",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -85,32 +134,11 @@
       "published": "2026-12-19T10:00:00-05:00"
     },
     {
-      "sourceId": "verge",
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to age",
-      "published": "2026-12-19T10:00:00-05:00"
-    },
-    {
       "sourceId": "artnews",
       "title": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
       "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/",
       "summary": "A curator, author, and MacArthur “Genius,” whose memoir is out now, singles out a revelatory artist.",
       "published": "2026-12-19T10:00:00+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge techn",
-      "published": "2026-12-19T09:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside refe",
-      "published": "2026-12-19T09:00:00-05:00"
     },
     {
       "sourceId": "artnews",
@@ -139,27 +167,6 @@
       "url": "https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180/",
       "summary": "The collection also includes works by Andy Warhol, Piet Mondrian, and Les Lalanne.",
       "published": "2026-12-18T18:17:09+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "California College of the Arts Staff Vote to Authorize a Strike Over ‘Outrageous’ Conditions",
-      "url": "https://www.artnews.com/art-news/news/california-college-of-the-arts-staff-vote-to-authorize-a-strike-over-outrageous-conditions-1234811168/",
-      "summary": "The school is slated to close in 2027, its campus taken over by a school named for Nvidia CEO Jensen Huang.",
-      "published": "2026-12-18T16:55:32+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Ancient Roman Art and Adolescence Star in One of the Year’s Great Films",
-      "url": "https://www.artnews.com/art-news/news/la-gradiva-ancient-roman-art-pompeii-1234811167/",
-      "summary": "La Gradiva features an array of French teens who visit Pompeii and other cultural sites in and near Naples.",
-      "published": "2026-12-18T16:50:17+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Who Is the Author of Bianca Censori? Her 10-Foot-Tall AI Robot Won’t Say",
-      "url": "https://www.artnews.com/art-news/artists/who-is-the-author-of-bianca-censori-10-foot-tall-ai-robot-1234811154/",
-      "summary": "Despite the image Ye and Bianca Censori have cultivated, the artist has built an impressive CV. So why is it so hard to believe she’s the author?",
-      "published": "2026-12-18T15:43:34+00:00"
     },
     {
       "sourceId": "nieman",
@@ -244,13 +251,6 @@
       "url": "https://www.niemanlab.org/2026/12/well-stop-talking-about-saving-journalism-and-start-talking-about-informing-people/",
       "summary": "When do we stop talking so much about saving journalism and start talking more about informing people? I hope 2027 is the year. I say this as someone who has spent much of her professional life trying to sustain journali",
       "published": "2026-12-18T15:33:26+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "The ‘Manhattan Multiplier’: How the Borough President and New York’s Museums Turned $50 M. into $102.1 M.",
-      "url": "https://www.artnews.com/art-news/news/manhattan-multiplier-borough-president-new-york-museums-1234811027/",
-      "summary": "Institutions ranging from the Metropolitan Museum of Art to the Museum of Chinese in America and El Museo del Barrio leveraged funds from the new borough president.",
-      "published": "2026-12-18T15:21:16+00:00"
     },
     {
       "sourceId": "filmmaker",
