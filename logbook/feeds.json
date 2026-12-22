@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:35:54.310520+00:00",
+  "updatedAt": "2026-12-22T14:00:22.552557+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,62 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "The Year in Asia: Hong Kong Auctions Jump 35 Percent as Art Market Matures Beyond the Hype",
+      "url": "https://www.artnews.com/list/art-news/market/the-year-in-asia-art-market-1234811259/",
+      "summary": "The region can no longer be defined by a single narrative.",
+      "published": "2026-12-22T12:57:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
+      "url": "https://www.artnews.com/art-news/news/the-year-in-conflict-war-in-iran-and-ukraine-art-1234811321/",
+      "summary": "In 2026, war loomed larger than ever over the art world.",
+      "published": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot",
+      "published": "2026-12-22T08:27:18-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Xbox is down, stopping users from signing in and playing games",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with rep",
+      "published": "2026-12-22T08:07:33-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group ",
+      "published": "2026-12-22T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The danger in Surprise",
+      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council",
+      "published": "2026-12-22T07:30:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The smart home in 2026 was all talk",
+      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of ar",
+      "published": "2026-12-22T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleag",
+      "published": "2026-12-22T05:41:22-05:00"
+    },
     {
       "sourceId": "artnews",
       "title": "24-Year-Old Arrested for Vandalizing Roman Villa’s Statues After Scaling Wall and Swinging Iron Bar",
@@ -111,62 +167,6 @@
       "url": "https://www.artnews.com/art-news/news/rossetti-painting-reattributed-fitzwilliam-museum-copy-1234811358/",
       "summary": "The painting depicts Annie Miller, a pre-Raphaelite model with full lips and golden curls holding a pendant engraved with a symbol of a torch.",
       "published": "2026-12-21T15:27:07+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Decade-Long Legal Dispute Over Alphonse Mucha’s ‘Slav Epic’ Comes to an End",
-      "url": "https://www.artnews.com/art-news/news/alphonse-mucha-slav-epic-prague-legal-dispute-settlement-1234811355/",
-      "summary": "Nearly a century after he gave the 20 paintings to Prague, the city has agreed to build them a permanent home.",
-      "published": "2026-12-21T15:19:10+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Saint Louis Art Museum’s Impressionism Show Closes After Bird Enters Galleries",
-      "url": "https://www.artnews.com/art-news/news/saint-louis-art-museum-impressionism-show-closed-bird-1234811346/",
-      "summary": "\"We are working to safely locate and remove it as quickly as possible,\" the museum said.",
-      "published": "2026-12-21T14:47:08+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was",
-      "published": "2026-12-21T14:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Pape",
-      "published": "2026-12-21T12:57:29-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could b",
-      "published": "2026-12-21T12:22:16-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" ",
-      "published": "2026-12-21T10:45:26-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s eco",
-      "published": "2026-12-21T10:42:24-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of c",
-      "published": "2026-12-21T10:00:00-05:00"
     },
     {
       "sourceId": "nieman",
