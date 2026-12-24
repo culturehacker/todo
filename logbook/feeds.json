@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:52:46.151399+00:00",
+  "updatedAt": "2026-12-24T22:54:42.765636+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -29,6 +29,20 @@
   ],
   "items": [
     {
+      "sourceId": "verge",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv",
+      "published": "2026-12-24T13:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed op",
+      "published": "2026-12-24T10:30:00-05:00"
+    },
+    {
       "sourceId": "artnews",
       "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
       "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
@@ -37,7 +51,7 @@
     },
     {
       "sourceId": "artnews",
-      "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
+      "title": "At the Frick, An “Indigenous Intervention” Goes Beyond Tired Tropes",
       "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
       "summary": "Kent Monkman’s campy paintings understand that identity is currency.",
       "published": "2026-12-24T10:00:00+00:00"
@@ -153,20 +167,6 @@
       "url": "https://www.artnews.com/art-news/reviews/penn-museums-new-egypt-galleries-human-scaled-history-1234811542/",
       "summary": "The first phase of the Penn Museum's revamped Egypt galleries puts people over pharaohs, with illuminating results.",
       "published": "2026-12-23T15:06:58+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the exce",
-      "published": "2026-12-23T13:47:35-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung anno",
-      "published": "2026-12-23T11:46:55-05:00"
     },
     {
       "sourceId": "nieman",
