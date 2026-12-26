@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:52:50.147455+00:00",
+  "updatedAt": "2026-12-26T13:02:48.077646+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,27 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "Our Most-Read Stories of 2026",
+      "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
+      "summary": "Our readers were interested in infrastructure, criticism, cringe, and more.",
+      "published": "2026-12-26T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have cri",
+      "published": "2026-12-26T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, espec",
+      "published": "2026-12-26T07:00:00-05:00"
+    },
     {
       "sourceId": "verge",
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
@@ -72,16 +93,16 @@
     },
     {
       "sourceId": "artnews",
-      "title": "At the Frick, An “Indigenous Intervention” Goes Beyond Tired Tropes",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
-      "summary": "Kent Monkman’s campy paintings understand that identity is currency.",
+      "title": "The Year in Black Art: Six New York Exhibitions",
+      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
+      "summary": "Six New York exhibitions opened new conversations on the expansiveness of Black art and its critical discourse",
       "published": "2026-12-24T10:00:00+00:00"
     },
     {
       "sourceId": "artnews",
-      "title": "The Year in Black Art: Six New York Exhibitions",
-      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
-      "summary": "Six New York exhibitions opened new conversations on the expansiveness of Black art and its critical discourse",
+      "title": "At the Frick, An “Indigenous Intervention” Goes Beyond Tired Tropes",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
+      "summary": "Kent Monkman’s campy paintings understand that identity is currency.",
       "published": "2026-12-24T10:00:00+00:00"
     },
     {
@@ -111,20 +132,6 @@
       "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
       "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe",
       "published": "2026-12-24T07:34:55-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The night sky is not your server farm",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is l",
-      "published": "2026-12-24T07:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The c",
-      "published": "2026-12-24T06:27:03-05:00"
     },
     {
       "sourceId": "artnews",
@@ -160,13 +167,6 @@
       "url": "https://www.artnews.com/art-news/news/ukraine-evacuates-783-museum-artefacts-louvre-iceland-1234811590/",
       "summary": "The artefacts include icons from the collection of the National Art Museum of Ukraine and drawings by Taras Shevchenko.",
       "published": "2026-12-23T15:32:28+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Penn Museum’s New Egypt Galleries Make the Case for Human-Scaled History",
-      "url": "https://www.artnews.com/art-news/reviews/penn-museums-new-egypt-galleries-human-scaled-history-1234811542/",
-      "summary": "The first phase of the Penn Museum's revamped Egypt galleries puts people over pharaohs, with illuminating results.",
-      "published": "2026-12-23T15:06:58+00:00"
     },
     {
       "sourceId": "nieman",
