@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:32:43.262501+00:00",
+  "updatedAt": "2026-12-28T22:28:01.613658+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -29,6 +29,97 @@
   ],
   "items": [
     {
+      "sourceId": "artnews",
+      "title": "London Mayor Sadiq Khan Named British Museum Trustee, Calls For ‘Sharing’ Parthenon Marbles",
+      "url": "https://www.artnews.com/art-news/news/london-mayor-sadiq-khan-british-museum-trustee-parthenon-marbles-1234811826/",
+      "summary": "In the past, the Labour Party mayor has called for the UK and Greece to find a \"win-win solution\" on the ancient marbles, but some question his appointment as a possible conflict of interest.",
+      "published": "2026-12-28T19:41:38+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Cash-Strapped Newcastle City Council Owns Art Collection Worth Over $140 M.",
+      "url": "https://www.artnews.com/art-news/news/newcastle-owns-art-collection-worth-over-140m-1234811806/",
+      "summary": "Most of the northeastern British city’s public art collection numbering 34,588 items were donated under the condition they never be sold.",
+      "published": "2026-12-28T19:39:14+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Italian Renaissance Painting, Seized from Florida Museum in 2011 as Nazi Loot, Heads Back to Auction at Christie’s in February",
+      "url": "https://www.artnews.com/art-news/news/girolamo-romanino-painting-seized-florida-museum-nazi-loot-christies-old-master-1234811810/",
+      "summary": "The painting, by Girolamo Romanino, had been on loan to the museum by the Pinacoteca di Brera in Milan.",
+      "published": "2026-12-28T17:57:31+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Sanaz Askari, Advisor and Curator of Sheikh Zayed’s Art Collection, Discusses the Middle East’s Art Market Boom",
+      "url": "https://www.artnews.com/art-news/news/sanaz-askari-sheikh-zayed-art-curator-middle-east-market-1234811767/",
+      "summary": "Askari oversees Sheikh Zayed bin Sultan bin Khalifa Al Nahyan's vast art collection and has previously worked with the UAE government on art strategies.",
+      "published": "2026-12-28T17:53:04+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Artists David Manzur, Velu Viswanathan, and Hassan Abdulrahman Ali Al Mulla Have Died, and More: Morning Links for December 28, 2026",
+      "url": "https://www.artnews.com/art-news/news/david-manzur-velu-viswanathan-and-hassan-abdulrahman-ali-al-mulla-dead-1234811800/",
+      "summary": "Manzur was 97.",
+      "published": "2026-12-28T16:00:32+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42",
+      "published": "2026-12-28T12:16:06-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a Linke",
+      "published": "2026-12-28T10:46:39-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes ",
+      "published": "2026-12-28T10:13:10-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photo",
+      "published": "2026-12-28T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chor",
+      "published": "2026-12-28T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c",
+      "published": "2026-12-28T07:30:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took i",
+      "published": "2026-12-28T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of ",
+      "published": "2026-12-28T07:00:00-05:00"
+    },
+    {
       "sourceId": "verge",
       "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
       "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
@@ -48,55 +139,6 @@
       "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
       "summary": "Our readers were interested in infrastructure, criticism, cringe, and more.",
       "published": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have cri",
-      "published": "2026-12-26T08:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, espec",
-      "published": "2026-12-26T07:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been work",
-      "published": "2026-12-25T08:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
-      "published": "2026-12-25T07:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live t",
-      "published": "2026-12-25T07:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv",
-      "published": "2026-12-24T13:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed op",
-      "published": "2026-12-24T10:30:00-05:00"
     },
     {
       "sourceId": "artnews",
@@ -125,48 +167,6 @@
       "url": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/",
       "summary": "The Beninese French artist’s ritual-infused paintings and architectural installations expose the enduring legacy of colonialism and the violence hidden in plain sight.",
       "published": "2026-12-24T10:00:00+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that ",
-      "published": "2026-12-24T08:08:03-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "SoCal Home Designed by Visionary Artist James Hubbell Listed for $1.2 M.",
-      "url": "https://www.artnews.com/list/art-news/news/home-designed-visionary-artist-james-hubbell-listing-1234811577/",
-      "summary": "The 9.8-acre property in Jamul, east of San Diego, features hand-laid stonework, a detached art studio, and a wine cellar.",
-      "published": "2026-12-23T19:55:58+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
-      "url": "https://www.artnews.com/art-news/market/bonhams-freemans-rago-wright-record-increased-sales-2026-1234811634/",
-      "summary": "Luxury was a common dominator at Bonhams and Freeman's.",
-      "published": "2026-12-23T18:53:16+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Oolite Returns to Two-Year Residency Model, AlUla Arts Festival Returns, and More: Industry Moves for December 23, 2026",
-      "url": "https://www.artnews.com/art-news/market/oolite-returns-to-two-year-residency-model-alula-arts-festival-returns-industry-moves-1234811713/",
-      "summary": "Merry Christmas Eve Eve! Here’s a round-up of who’s moving and shaking in the art trade this week.",
-      "published": "2026-12-23T18:48:00+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "The Year in Art-World Collaborations, From a Global Tri-Museum Partnership to an Auction Wagering Platform",
-      "url": "https://www.artnews.com/art-news/market/the-year-in-art-world-collaborations-museums-galleries-1234806959/",
-      "summary": "Institutions like MoMA and the Centre Pompidou and companies including Artnet and Kalshi got in bed together in 2026. Will the marriages last?",
-      "published": "2026-12-23T18:10:09+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Ukraine Evacuates 783 Museum Artifacts to the Louvre and Other European Museums",
-      "url": "https://www.artnews.com/art-news/news/ukraine-evacuates-783-museum-artefacts-louvre-iceland-1234811590/",
-      "summary": "The artefacts include icons from the collection of the National Art Museum of Ukraine and drawings by Taras Shevchenko.",
-      "published": "2026-12-23T15:32:28+00:00"
     },
     {
       "sourceId": "nieman",
