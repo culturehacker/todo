@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:06:54.013079+00:00",
+  "updatedAt": "2026-12-29T19:57:32.086586+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -30,6 +30,118 @@
   "items": [
     {
       "sourceId": "artnews",
+      "title": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
+      "url": "https://www.artnews.com/art-news/news/sothebys-breuer-building-90-million-loan-1234811895/",
+      "summary": "The refinancing of the former Whitney Museum building comes as the auction house works through debt left from its 2019 leveraged buyout.",
+      "published": "2026-12-29T19:33:59+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "British Museum Chair Defends Taking Private Sponsorships: ‘The Taxpayer’s Not Going to Cough Up’",
+      "url": "https://www.artnews.com/art-news/news/british-museum-chair-defends-private-sponsorships-taxpayers-not-coughing-up-1234811880/",
+      "summary": "George Osborne spoke about a perceived Bayeux Tapestry-aided rebound for the museum following past controversies.",
+      "published": "2026-12-29T17:36:33+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Gianfranco Benedetti, Dealer Who Carried Arte Povera to the World, Has Died at 77",
+      "url": "https://www.artnews.com/art-news/news/gianfranco-benedetti-dealer-dead-1234811876/",
+      "summary": "He worked with Galleria Christian Stein and Magazzino Italian art.",
+      "published": "2026-12-29T17:33:57+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Craig Baldwin, Influential Underground Filmmaker, Had Died at 74",
+      "url": "https://www.artnews.com/art-news/news/craig-baldwin-experimental-filmmaker-had-died-at-74-1234811881/",
+      "summary": "A staple of San Francisco's filmmaking history, Baldwin was also known for his prank documentaries, which blend fact and fiction.",
+      "published": "2026-12-29T16:47:01+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "British Museum Chair Defends Taking Private Donations, and More: Morning Links for December 29, 2026",
+      "url": "https://www.artnews.com/art-news/news/british-museum-private-donations-morning-links-1234811871/",
+      "summary": "George Osborne had a wide-ranging end-of-year interview with the New York Times.",
+      "published": "2026-12-29T15:39:48+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-",
+      "published": "2026-12-29T11:30:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will co",
+      "published": "2026-12-29T11:04:50-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Why a Generation of Artists Is Flocking to Feature Films",
+      "url": "https://www.artnews.com/art-in-america/features/artists-feature-films-andrew-norman-wilson-josh-kline-aria-dean-1234811824/",
+      "summary": "A generation of artists is flocking to feature films.",
+      "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "2026 Was a ‘Complicated’ Year for Africa’s Sprawling Art Market",
+      "url": "https://www.artnews.com/art-news/news/africa-art-market-2026-galleries-fairs-1234811518/",
+      "summary": "Collectors on the continent grew more passionate, even as galleries started to close.",
+      "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a c",
+      "published": "2026-12-29T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help y",
+      "published": "2026-12-29T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification",
+      "published": "2026-12-29T08:57:14-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But",
+      "published": "2026-12-29T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountabil",
+      "published": "2026-12-29T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the s",
+      "published": "2026-12-29T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The und",
+      "published": "2026-12-29T06:11:29-05:00"
+    },
+    {
+      "sourceId": "artnews",
       "title": "Sotheby’s Hong Kong Maison Drew 1.6 Million Visitors in 2026, Asia Chairman Says",
       "url": "https://www.artnews.com/art-news/market/sothebys-hong-kong-maison-visitors-nicolas-chow-1234811864/",
       "summary": "\"We don't want to just sell things. We also wanted to provide great experiences to our public,\" Sotheby's Asia chairman Nicolas Chow said.",
@@ -50,123 +162,11 @@
       "published": "2026-12-28T19:39:14+00:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Italian Renaissance Painting, Seized from Florida Museum in 2011 as Nazi Loot, Heads Back to Auction at Christie’s in February",
-      "url": "https://www.artnews.com/art-news/news/girolamo-romanino-painting-seized-florida-museum-nazi-loot-christies-old-master-1234811810/",
-      "summary": "The painting, by Girolamo Romanino, had been on loan to the museum by the Pinacoteca di Brera in Milan.",
-      "published": "2026-12-28T17:57:31+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Sanaz Askari, Advisor and Curator of Sheikh Zayed’s Art Collection, Discusses the Middle East’s Art Market Boom",
-      "url": "https://www.artnews.com/art-news/news/sanaz-askari-sheikh-zayed-art-curator-middle-east-market-1234811767/",
-      "summary": "Askari oversees Sheikh Zayed bin Sultan bin Khalifa Al Nahyan's vast art collection and has previously worked with the UAE government on art strategies.",
-      "published": "2026-12-28T17:53:04+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Artists David Manzur, Velu Viswanathan, and Hassan Abdulrahman Ali Al Mulla Have Died, and More: Morning Links for December 28, 2026",
-      "url": "https://www.artnews.com/art-news/news/david-manzur-velu-viswanathan-and-hassan-abdulrahman-ali-al-mulla-dead-1234811800/",
-      "summary": "Manzur was 97.",
-      "published": "2026-12-28T16:00:32+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
       "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
       "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42",
       "published": "2026-12-28T12:16:06-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a Linke",
-      "published": "2026-12-28T10:46:39-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes ",
-      "published": "2026-12-28T10:13:10-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photo",
-      "published": "2026-12-28T09:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chor",
-      "published": "2026-12-28T08:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c",
-      "published": "2026-12-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Pixel Tag is almost the best Android tracker around",
-      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took i",
-      "published": "2026-12-28T07:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of ",
-      "published": "2026-12-28T07:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with ",
-      "published": "2026-12-27T09:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "How China’s EVs became an existential threat to the US",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as th",
-      "published": "2026-12-27T07:00:00-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Our Most-Read Stories of 2026",
-      "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
-      "summary": "Our readers were interested in infrastructure, criticism, cringe, and more.",
-      "published": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
-      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
-      "summary": "The International Institute of St. Louis was one of the five key sites of Counterpublic, which recently closed.",
-      "published": "2026-12-24T10:30:00+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "The Year in Black Art: Six New York Exhibitions",
-      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
-      "summary": "Six New York exhibitions opened new conversations on the expansiveness of Black art and its critical discourse",
-      "published": "2026-12-24T10:00:00+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "At the Frick, An “Indigenous Intervention” Goes Beyond Tired Tropes",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
-      "summary": "Kent Monkman’s campy paintings understand that identity is currency.",
-      "published": "2026-12-24T10:00:00+00:00"
     },
     {
       "sourceId": "nieman",
