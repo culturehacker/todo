@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:57:32.086586+00:00",
+  "updatedAt": "2026-12-30T06:26:13.199407+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -30,10 +30,38 @@
   "items": [
     {
       "sourceId": "artnews",
+      "title": "New Details Reveal Deceptive Maneuvering Behind Trump’s Demolition of East Wing and D.C. Remake",
+      "url": "https://www.artnews.com/artnews/news/details-reveal-trumps-deceptive-maneuvering-to-demolish-east-wing-and-remake-d-c-1234811911/",
+      "summary": "Trump claimed the White House ballroom “won’t interfere with the current building” that was the East Wing, but new evidence shows plans were already in place to demolish the structure.",
+      "published": "2026-12-29T22:34:12+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Russian Culture Campaign Features Art Looted from Kherson, Museum Says",
+      "url": "https://www.artnews.com/art-news/news/russian-culture-campaign-art-looted-kherson-museum-1234811905/",
+      "summary": "At an event for the campaign, titled \"Boundless Russia,\" organizers allegedly gave foreign nationals booklets illustrated with two looted paintings.",
+      "published": "2026-12-29T20:56:49+00:00"
+    },
+    {
+      "sourceId": "artnews",
       "title": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
       "url": "https://www.artnews.com/art-news/news/sothebys-breuer-building-90-million-loan-1234811895/",
       "summary": "The refinancing of the former Whitney Museum building comes as the auction house works through debt left from its 2019 leveraged buyout.",
       "published": "2026-12-29T19:33:59+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (L",
+      "published": "2026-12-29T18:24:45-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, report",
+      "published": "2026-12-29T17:44:41-05:00"
     },
     {
       "sourceId": "artnews",
@@ -134,39 +162,11 @@
       "published": "2026-12-29T07:00:00-05:00"
     },
     {
-      "sourceId": "verge",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The und",
-      "published": "2026-12-29T06:11:29-05:00"
-    },
-    {
       "sourceId": "artnews",
       "title": "Sotheby’s Hong Kong Maison Drew 1.6 Million Visitors in 2026, Asia Chairman Says",
       "url": "https://www.artnews.com/art-news/market/sothebys-hong-kong-maison-visitors-nicolas-chow-1234811864/",
       "summary": "\"We don't want to just sell things. We also wanted to provide great experiences to our public,\" Sotheby's Asia chairman Nicolas Chow said.",
       "published": "2026-12-28T22:32:41+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "London Mayor Sadiq Khan Named British Museum Trustee, Calls For ‘Sharing’ Parthenon Marbles",
-      "url": "https://www.artnews.com/art-news/news/london-mayor-sadiq-khan-british-museum-trustee-parthenon-marbles-1234811826/",
-      "summary": "In the past, the Labour Party mayor has called for the UK and Greece to find a \"win-win solution\" on the ancient marbles, but some question his appointment as a possible conflict of interest.",
-      "published": "2026-12-28T19:41:38+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Cash-Strapped Newcastle City Council Owns Art Collection Worth Over $140 M.",
-      "url": "https://www.artnews.com/art-news/news/newcastle-owns-art-collection-worth-over-140m-1234811806/",
-      "summary": "Most of the northeastern British city’s public art collection numbering 34,588 items were donated under the condition they never be sold.",
-      "published": "2026-12-28T19:39:14+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42",
-      "published": "2026-12-28T12:16:06-05:00"
     },
     {
       "sourceId": "nieman",
