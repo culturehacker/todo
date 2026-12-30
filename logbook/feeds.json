@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:26:13.199407+00:00",
+  "updatedAt": "2026-12-30T19:31:39.193558+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,90 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "Saatchi Gallery Reports More Than $4.6 M. in Losses in 2025 Amid Financial ‘Uncertainty’",
+      "url": "https://www.artnews.com/art-news/news/saatchi-gallery-reports-loss-2025-financial-uncertainty-1234811958/",
+      "summary": "An auditor warned that the gallery’s debts and declining income may hinder \"the company’s ability to continue.\"",
+      "published": "2026-12-30T17:56:51+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Cuban Artists Respond to US Bombing, US Pavilion Stranded at Venice Biennale, and More: Morning Links for December 30, 2026",
+      "url": "https://www.artnews.com/art-news/news/cuban-artists-respond-us-bombing-alma-allen-morning-links-1234811967/",
+      "summary": "Here's what we're reading this morning.",
+      "published": "2026-12-30T16:54:52+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "2026 Was a Year of Contrasts and Renewed Ambition Across Europe’s Various Art Scenes",
+      "url": "https://www.artnews.com/list/art-news/news/year-in-review-2026-european-art-scenes-1234811948/",
+      "summary": "A look back at the developments and openings that defined the year.",
+      "published": "2026-12-30T16:48:45+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Plans Revived for Major Madrid Museum from Collector Patrizia Sandretto Re Rebaudengo",
+      "url": "https://www.artnews.com/art-news/news/patrizia-sandretto-re-rebaudengo-madrid-museum-plan-revived-1234811935/",
+      "summary": "She has been trying to open an institution in the city since 2017.",
+      "published": "2026-12-30T15:45:18+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Alma Allen’s Biennale Sculptures Are Still Stuck in Venice",
+      "url": "https://www.artnews.com/art-news/news/alma-allens-venice-biennale-2026-sculptures-stuck-1234811930/",
+      "summary": "The organizers of the US Pavilion. reportedly don't have the money to send the sculptures to Alma Allen's Paris studio.",
+      "published": "2026-12-30T15:43:45+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Poly",
+      "published": "2026-12-30T13:25:25-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In ",
+      "published": "2026-12-30T10:23:46-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
+      "published": "2026-12-30T09:28:47-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-gener",
+      "published": "2026-12-30T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch",
+      "published": "2026-12-30T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in",
+      "published": "2026-12-30T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat",
+      "published": "2026-12-30T06:00:48-05:00"
+    },
     {
       "sourceId": "artnews",
       "title": "New Details Reveal Deceptive Maneuvering Behind Trump’s Demolition of East Wing and D.C. Remake",
@@ -78,95 +162,11 @@
       "published": "2026-12-29T17:33:57+00:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Craig Baldwin, Influential Underground Filmmaker, Had Died at 74",
-      "url": "https://www.artnews.com/art-news/news/craig-baldwin-experimental-filmmaker-had-died-at-74-1234811881/",
-      "summary": "A staple of San Francisco's filmmaking history, Baldwin was also known for his prank documentaries, which blend fact and fiction.",
-      "published": "2026-12-29T16:47:01+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "British Museum Chair Defends Taking Private Donations, and More: Morning Links for December 29, 2026",
-      "url": "https://www.artnews.com/art-news/news/british-museum-private-donations-morning-links-1234811871/",
-      "summary": "George Osborne had a wide-ranging end-of-year interview with the New York Times.",
-      "published": "2026-12-29T15:39:48+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
       "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
       "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-",
       "published": "2026-12-29T11:30:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will co",
-      "published": "2026-12-29T11:04:50-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Why a Generation of Artists Is Flocking to Feature Films",
-      "url": "https://www.artnews.com/art-in-america/features/artists-feature-films-andrew-norman-wilson-josh-kline-aria-dean-1234811824/",
-      "summary": "A generation of artists is flocking to feature films.",
-      "published": "2026-12-29T10:00:00+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "2026 Was a ‘Complicated’ Year for Africa’s Sprawling Art Market",
-      "url": "https://www.artnews.com/art-news/news/africa-art-market-2026-galleries-fairs-1234811518/",
-      "summary": "Collectors on the continent grew more passionate, even as galleries started to close.",
-      "published": "2026-12-29T10:00:00+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a c",
-      "published": "2026-12-29T09:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help y",
-      "published": "2026-12-29T09:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification",
-      "published": "2026-12-29T08:57:14-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But",
-      "published": "2026-12-29T08:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountabil",
-      "published": "2026-12-29T08:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the s",
-      "published": "2026-12-29T07:00:00-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Sotheby’s Hong Kong Maison Drew 1.6 Million Visitors in 2026, Asia Chairman Says",
-      "url": "https://www.artnews.com/art-news/market/sothebys-hong-kong-maison-visitors-nicolas-chow-1234811864/",
-      "summary": "\"We don't want to just sell things. We also wanted to provide great experiences to our public,\" Sotheby's Asia chairman Nicolas Chow said.",
-      "published": "2026-12-28T22:32:41+00:00"
     },
     {
       "sourceId": "nieman",
