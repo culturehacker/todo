@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:31:39.193558+00:00",
+  "updatedAt": "2026-12-31T06:21:02.945121+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -30,6 +30,55 @@
   "items": [
     {
       "sourceId": "artnews",
+      "title": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
+      "url": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
+      "summary": "His ouster has intensified artists' demands for transparency in the Biennale's decision-making.",
+      "published": "2026-12-30T21:26:55+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "2026 Was the Year Conspiracies Came to Museums",
+      "url": "https://www.artnews.com/art-news/news/2026-the-year-conspiracy-came-to-the-museum-1234812090/",
+      "summary": "Conspiracists, activists, and the president all wanted the same thing: institutional authority.",
+      "published": "2026-12-30T21:02:19+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Sharjah Museum Reopens, Art Central’s Curators, and More: Industry Moves for December 30, 2026",
+      "url": "https://www.artnews.com/art-news/market/sharjah-museum-reopens-art-centrals-curators-industry-moves-1234812153/",
+      "summary": "Happy (Almost) New Year! Here's who's moving and shaking in the art world this week.",
+      "published": "2026-12-30T20:53:39+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Love, but Verify: What the Art Market Recovery Really Looked Like in 2026",
+      "url": "https://www.artnews.com/art-news/market/2026-what-the-art-market-recovery-really-looked-like-1234812145/",
+      "summary": "After several years of hand-wringing, there are legitimate reasons to feel good about the art business again.",
+      "published": "2026-12-30T20:49:21+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Irving Norman’s Tragically Timeless M.F.I. Complex Graces the Cover of Our Latest Issue",
+      "url": "https://www.artnews.com/art-in-america/interviews/irving-norman-talia-heiman-san-jose-museum-of-art-1234812084/",
+      "summary": "The painting is on view at the San Jose Museum of Art.",
+      "published": "2026-12-30T20:24:28+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "6 Significant Album Covers by Artists in 2026",
+      "url": "https://www.artnews.com/list/art-news/news/album-covers-by-artists-1234812001/",
+      "summary": "See good ones for Sunn O))), Kurt Vile, Space Afrika, The Strokes, Hildur Guðnadóttir, and Interpol.",
+      "published": "2026-12-30T19:42:38+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali",
+      "published": "2026-12-30T17:59:07-05:00"
+    },
+    {
+      "sourceId": "artnews",
       "title": "Saatchi Gallery Reports More Than $4.6 M. in Losses in 2025 Amid Financial ‘Uncertainty’",
       "url": "https://www.artnews.com/art-news/news/saatchi-gallery-reports-loss-2025-financial-uncertainty-1234811958/",
       "summary": "An auditor warned that the gallery’s debts and declining income may hinder \"the company’s ability to continue.\"",
@@ -55,13 +104,6 @@
       "url": "https://www.artnews.com/art-news/news/patrizia-sandretto-re-rebaudengo-madrid-museum-plan-revived-1234811935/",
       "summary": "She has been trying to open an institution in the city since 2017.",
       "published": "2026-12-30T15:45:18+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Alma Allen’s Biennale Sculptures Are Still Stuck in Venice",
-      "url": "https://www.artnews.com/art-news/news/alma-allens-venice-biennale-2026-sculptures-stuck-1234811930/",
-      "summary": "The organizers of the US Pavilion. reportedly don't have the money to send the sculptures to Alma Allen's Paris studio.",
-      "published": "2026-12-30T15:43:45+00:00"
     },
     {
       "sourceId": "verge",
@@ -113,27 +155,6 @@
       "published": "2026-12-30T06:00:48-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "New Details Reveal Deceptive Maneuvering Behind Trump’s Demolition of East Wing and D.C. Remake",
-      "url": "https://www.artnews.com/artnews/news/details-reveal-trumps-deceptive-maneuvering-to-demolish-east-wing-and-remake-d-c-1234811911/",
-      "summary": "Trump claimed the White House ballroom “won’t interfere with the current building” that was the East Wing, but new evidence shows plans were already in place to demolish the structure.",
-      "published": "2026-12-29T22:34:12+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Russian Culture Campaign Features Art Looted from Kherson, Museum Says",
-      "url": "https://www.artnews.com/art-news/news/russian-culture-campaign-art-looted-kherson-museum-1234811905/",
-      "summary": "At an event for the campaign, titled \"Boundless Russia,\" organizers allegedly gave foreign nationals booklets illustrated with two looted paintings.",
-      "published": "2026-12-29T20:56:49+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
-      "url": "https://www.artnews.com/art-news/news/sothebys-breuer-building-90-million-loan-1234811895/",
-      "summary": "The refinancing of the former Whitney Museum building comes as the auction house works through debt left from its 2019 leveraged buyout.",
-      "published": "2026-12-29T19:33:59+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
       "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
@@ -146,27 +167,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, report",
       "published": "2026-12-29T17:44:41-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "British Museum Chair Defends Taking Private Sponsorships: ‘The Taxpayer’s Not Going to Cough Up’",
-      "url": "https://www.artnews.com/art-news/news/british-museum-chair-defends-private-sponsorships-taxpayers-not-coughing-up-1234811880/",
-      "summary": "George Osborne spoke about a perceived Bayeux Tapestry-aided rebound for the museum following past controversies.",
-      "published": "2026-12-29T17:36:33+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Gianfranco Benedetti, Dealer Who Carried Arte Povera to the World, Has Died at 77",
-      "url": "https://www.artnews.com/art-news/news/gianfranco-benedetti-dealer-dead-1234811876/",
-      "summary": "He worked with Galleria Christian Stein and Magazzino Italian art.",
-      "published": "2026-12-29T17:33:57+00:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-",
-      "published": "2026-12-29T11:30:00-05:00"
     },
     {
       "sourceId": "nieman",
