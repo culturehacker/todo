@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:21:02.945121+00:00",
+  "updatedAt": "2026-12-31T19:50:43.307998+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -30,6 +30,90 @@
   "items": [
     {
       "sourceId": "artnews",
+      "title": "Construction of Dog Park in Japan May Have Harmed Paleolithic Archaeological Site",
+      "url": "https://www.artnews.com/art-news/news/dog-park-archaeological-site-japan-1234812412/",
+      "summary": "Tools excavated there have been estimated to be about 42,300 years old.",
+      "published": "2026-12-31T18:54:33+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Frank Gaard, ‘Sado-Picturist’ Artist Who Tested Taboos, Dies at 82",
+      "url": "https://www.artnews.com/art-news/news/frank-gaard-artist-dead-1234812066/",
+      "summary": "His Artpolice magazine amassed him a cult following.",
+      "published": "2026-12-31T15:57:27+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK",
+      "url": "https://www.artnews.com/art-news/news/nnena-kalu-damehood-new-year-honours-1234812379/",
+      "summary": "She won the 2025 prize for swirling abstract drawings and cocoon-like sculptures bound with VHS tape.",
+      "published": "2026-12-31T15:54:53+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "In Memoriam 2026: Notable Artists, Dealers, Curators, and Collectors Who Died This Year",
+      "url": "https://www.artnews.com/list/art-news/news/in-memoriam-2026-notable-artists-dealers-curators-collectors-1234812031/",
+      "summary": "This year, our list includes the famous and the not-so-famous, insiders and outsiders, those who had long careers and those whose lives were cut tragically short",
+      "published": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "2027 Preview: 20 Museum Openings, Art Exhibitions, and Biennials to Look Forward To",
+      "url": "https://www.artnews.com/list/art-news/news/2027-art-preview-openings-exhibitions-biennials-1234811624/",
+      "summary": "Documenta leads the offerings.",
+      "published": "2026-12-31T14:30:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-th",
+      "published": "2026-12-31T14:24:54-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "In 2026, Museums, Galleries, and Publications Explored the Breadth of Latinx Art",
+      "url": "https://www.artnews.com/list/art-news/news/latinx-art-2026-year-in-review-1234811823/",
+      "summary": "This year has been as robust as ever in terms of Latinx art offerings.",
+      "published": "2026-12-31T14:00:00+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Gwangju Biennale Foundation Dismisses President Over Taiwan Pavilion, Looted Artworks Found in Ukraine, and More: Morning Links for December 31, 2026",
+      "url": "https://www.artnews.com/art-news/news/gwangju-biennale-president-looted-art-ukraine-morning-links-1234812344/",
+      "summary": "Here's what we're reading this morning.",
+      "published": "2026-12-31T13:57:03+00:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "The Top 10 ARTnews Stories of 2026",
+      "url": "https://www.artnews.com/list/art-news/news/top-artnews-stories-2026-most-read-1234811987/",
+      "summary": "From a Jeffrey Epstein guide to a Josh Kline Q&A, these are the articles you loved the most.",
+      "published": "2026-12-31T12:12:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "2026: a year in art on The Verge",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a",
+      "published": "2026-12-31T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three ne",
+      "published": "2026-12-31T07:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the M",
+      "published": "2026-12-31T07:00:00-05:00"
+    },
+    {
+      "sourceId": "artnews",
       "title": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
       "url": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
       "summary": "His ouster has intensified artists' demands for transparency in the Biennale's decision-making.",
@@ -43,67 +127,11 @@
       "published": "2026-12-30T21:02:19+00:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Sharjah Museum Reopens, Art Central’s Curators, and More: Industry Moves for December 30, 2026",
-      "url": "https://www.artnews.com/art-news/market/sharjah-museum-reopens-art-centrals-curators-industry-moves-1234812153/",
-      "summary": "Happy (Almost) New Year! Here's who's moving and shaking in the art world this week.",
-      "published": "2026-12-30T20:53:39+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Love, but Verify: What the Art Market Recovery Really Looked Like in 2026",
-      "url": "https://www.artnews.com/art-news/market/2026-what-the-art-market-recovery-really-looked-like-1234812145/",
-      "summary": "After several years of hand-wringing, there are legitimate reasons to feel good about the art business again.",
-      "published": "2026-12-30T20:49:21+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Irving Norman’s Tragically Timeless M.F.I. Complex Graces the Cover of Our Latest Issue",
-      "url": "https://www.artnews.com/art-in-america/interviews/irving-norman-talia-heiman-san-jose-museum-of-art-1234812084/",
-      "summary": "The painting is on view at the San Jose Museum of Art.",
-      "published": "2026-12-30T20:24:28+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "6 Significant Album Covers by Artists in 2026",
-      "url": "https://www.artnews.com/list/art-news/news/album-covers-by-artists-1234812001/",
-      "summary": "See good ones for Sunn O))), Kurt Vile, Space Afrika, The Strokes, Hildur Guðnadóttir, and Interpol.",
-      "published": "2026-12-30T19:42:38+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "The EPA won’t pull the plug on its online archive just yet",
       "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
       "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali",
       "published": "2026-12-30T17:59:07-05:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Saatchi Gallery Reports More Than $4.6 M. in Losses in 2025 Amid Financial ‘Uncertainty’",
-      "url": "https://www.artnews.com/art-news/news/saatchi-gallery-reports-loss-2025-financial-uncertainty-1234811958/",
-      "summary": "An auditor warned that the gallery’s debts and declining income may hinder \"the company’s ability to continue.\"",
-      "published": "2026-12-30T17:56:51+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Cuban Artists Respond to US Bombing, US Pavilion Stranded at Venice Biennale, and More: Morning Links for December 30, 2026",
-      "url": "https://www.artnews.com/art-news/news/cuban-artists-respond-us-bombing-alma-allen-morning-links-1234811967/",
-      "summary": "Here's what we're reading this morning.",
-      "published": "2026-12-30T16:54:52+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "2026 Was a Year of Contrasts and Renewed Ambition Across Europe’s Various Art Scenes",
-      "url": "https://www.artnews.com/list/art-news/news/year-in-review-2026-european-art-scenes-1234811948/",
-      "summary": "A look back at the developments and openings that defined the year.",
-      "published": "2026-12-30T16:48:45+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "Plans Revived for Major Madrid Museum from Collector Patrizia Sandretto Re Rebaudengo",
-      "url": "https://www.artnews.com/art-news/news/patrizia-sandretto-re-rebaudengo-madrid-museum-plan-revived-1234811935/",
-      "summary": "She has been trying to open an institution in the city since 2017.",
-      "published": "2026-12-30T15:45:18+00:00"
     },
     {
       "sourceId": "verge",
@@ -139,34 +167,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch",
       "published": "2026-12-30T08:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The year AI hacked it all",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in",
-      "published": "2026-12-30T07:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat",
-      "published": "2026-12-30T06:00:48-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (L",
-      "published": "2026-12-29T18:24:45-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, report",
-      "published": "2026-12-29T17:44:41-05:00"
     },
     {
       "sourceId": "nieman",
