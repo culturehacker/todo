@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:54:58.484072+00:00",
+  "updatedAt": "2027-01-01T19:52:11.953496+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,48 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "verge",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the",
+      "published": "2027-01-01T13:03:32-05:00"
+    },
+    {
+      "sourceId": "artnews",
+      "title": "Works by Salvador Dalí, Diego Rivera, Frida Kahlo, and More Have Officially Entered the Public Domain",
+      "url": "https://www.artnews.com/list/art-news/news/public-domain-2027-artworks-1234812374/",
+      "summary": "Rio de Janeiro's Christ the Redeemer sculpture also joined alongside them.",
+      "published": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need a",
+      "published": "2027-01-01T11:56:47-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to",
+      "published": "2027-01-01T09:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic ",
+      "published": "2027-01-01T08:00:00-05:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding fl",
+      "published": "2027-01-01T08:00:00-05:00"
+    },
     {
       "sourceId": "artnews",
       "title": "In Lawsuit, Pennsylvania Gallery Accused of Aiding Warhol Forgery Scam Says It’s the Victim",
@@ -120,53 +162,11 @@
       "published": "2026-12-31T07:00:00-05:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
-      "url": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
-      "summary": "His ouster has intensified artists' demands for transparency in the Biennale's decision-making.",
-      "published": "2026-12-30T21:26:55+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "The EPA won’t pull the plug on its online archive just yet",
       "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
       "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali",
       "published": "2026-12-30T17:59:07-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Poly",
-      "published": "2026-12-30T13:25:25-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In ",
-      "published": "2026-12-30T10:23:46-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
-      "published": "2026-12-30T09:28:47-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-gener",
-      "published": "2026-12-30T09:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch",
-      "published": "2026-12-30T08:00:00-05:00"
     },
     {
       "sourceId": "nieman",
