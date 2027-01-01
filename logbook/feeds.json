@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:50:43.307998+00:00",
+  "updatedAt": "2027-01-01T06:54:58.484072+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,13 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "In Lawsuit, Pennsylvania Gallery Accused of Aiding Warhol Forgery Scam Says It’s the Victim",
+      "url": "https://www.artnews.com/art-news/news/warhol-forgery-scam-dane-fine-art-lawsuit-leslie-roberts-1234812423/",
+      "summary": "Dane Fine Art accused a sentenced Miami dealer of defamation.",
+      "published": "2026-12-31T20:19:52+00:00"
+    },
     {
       "sourceId": "artnews",
       "title": "Construction of Dog Park in Japan May Have Harmed Paleolithic Archaeological Site",
@@ -118,13 +125,6 @@
       "url": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
       "summary": "His ouster has intensified artists' demands for transparency in the Biennale's decision-making.",
       "published": "2026-12-30T21:26:55+00:00"
-    },
-    {
-      "sourceId": "artnews",
-      "title": "2026 Was the Year Conspiracies Came to Museums",
-      "url": "https://www.artnews.com/art-news/news/2026-the-year-conspiracy-came-to-the-museum-1234812090/",
-      "summary": "Conspiracists, activists, and the president all wanted the same thing: institutional authority.",
-      "published": "2026-12-30T21:02:19+00:00"
     },
     {
       "sourceId": "verge",
