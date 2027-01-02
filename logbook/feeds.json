@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:52:11.953496+00:00",
+  "updatedAt": "2027-01-02T06:14:28.146092+00:00",
   "sources": [
     {
       "id": "hyperallergic",
@@ -28,6 +28,20 @@
     }
   ],
   "items": [
+    {
+      "sourceId": "artnews",
+      "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
+      "url": "https://www.artnews.com/art-news/news/van-gogh-starry-night-moma-splashed-paint-protest-1234812442/",
+      "summary": "The NYPD took an unidentified individual into custody.",
+      "published": "2027-01-02T01:31:34+00:00"
+    },
+    {
+      "sourceId": "verge",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where",
+      "published": "2027-01-01T16:08:31-05:00"
+    },
     {
       "sourceId": "verge",
       "title": "Google raises Pixel 11 prices by up to $350",
@@ -134,13 +148,6 @@
       "published": "2026-12-31T13:57:03+00:00"
     },
     {
-      "sourceId": "artnews",
-      "title": "The Top 10 ARTnews Stories of 2026",
-      "url": "https://www.artnews.com/list/art-news/news/top-artnews-stories-2026-most-read-1234811987/",
-      "summary": "From a Jeffrey Epstein guide to a Josh Kline Q&A, these are the articles you loved the most.",
-      "published": "2026-12-31T12:12:00+00:00"
-    },
-    {
       "sourceId": "verge",
       "title": "2026: a year in art on The Verge",
       "url": "https://www.theverge.com/tech/1063368/art-2026-best",
@@ -160,13 +167,6 @@
       "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
       "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the M",
       "published": "2026-12-31T07:00:00-05:00"
-    },
-    {
-      "sourceId": "verge",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali",
-      "published": "2026-12-30T17:59:07-05:00"
     },
     {
       "sourceId": "nieman",
